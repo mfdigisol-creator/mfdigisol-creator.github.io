@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "ok": true,
-  "generatedAt": "2026-12-13T04:32:10.060Z",
+  "generatedAt": "2026-12-14T03:48:43.620Z",
   "dryRun": false,
   "checks": [
     {
       "id": "source-product-floor",
       "ok": true,
-      "actual": 1447,
+      "actual": 1387,
       "required": 100
     },
     {
@@ -25,17 +25,17 @@
     {
       "id": "collection-product-coverage",
       "ok": true,
-      "actual": 0.8540745978433799,
-      "required": 0.685147135643392,
-      "fetchedMemberships": 9663,
-      "reportedMemberships": 11314,
-      "previous": 0.85643391955424
+      "actual": 0.847832116113525,
+      "required": 0.683259678274704,
+      "fetchedMemberships": 9171,
+      "reportedMemberships": 10817,
+      "previous": 0.8540745978433799
     },
     {
       "id": "duplicate-supplier-skus",
       "ok": true,
       "actual": 4,
-      "requiredMaximum": 22
+      "requiredMaximum": 21
     },
     {
       "id": "ambiguous-scope-share",
@@ -47,54 +47,54 @@
     {
       "id": "catalogue-emergency-floor",
       "ok": true,
-      "actual": 1095,
+      "actual": 1044,
       "required": 50
     },
     {
       "id": "catalogue-shrink-limit",
       "ok": true,
-      "actual": 1095,
-      "required": 888,
-      "previous": 1110
+      "actual": 1044,
+      "required": 876,
+      "previous": 1095
     },
     {
       "id": "downstream-size-limit",
       "ok": true,
-      "actual": 1095,
+      "actual": 1044,
       "requiredMaximum": 10000
     }
   ],
   "summary": {
-    "sourceProducts": 1447,
+    "sourceProducts": 1387,
     "sourceCollections": 120,
-    "includedSourceProducts": 1074,
-    "excludedSourceProducts": 373,
+    "includedSourceProducts": 1023,
+    "excludedSourceProducts": 364,
     "ambiguousSourceProducts": 0,
-    "candidateProducts": 1095,
-    "previousCatalogueProducts": 1110,
-    "candidateVsPreviousPercent": -1.3513513513513513,
-    "collectionProductCoverage": 0.8540745978433799,
-    "previousCollectionProductCoverage": 0.85643391955424,
+    "candidateProducts": 1044,
+    "previousCatalogueProducts": 1095,
+    "candidateVsPreviousPercent": -4.657534246575342,
+    "collectionProductCoverage": 0.847832116113525,
+    "previousCollectionProductCoverage": 0.8540745978433799,
     "taxonomyFingerprint": "d439e6a2fcd5f38b4a65e4f075c01d2c64b7f56016179a52b4ce3b2f415fe7e9",
     "previousTaxonomyFingerprint": "d439e6a2fcd5f38b4a65e4f075c01d2c64b7f56016179a52b4ce3b2f415fe7e9",
-    "relationMappedProducts": 150,
-    "relationUnmappedProducts": 945,
+    "relationMappedProducts": 147,
+    "relationUnmappedProducts": 897,
     "relationGroups": 17,
     "relationGroupsWith3PlusProducts": 17,
     "ambiguousRelationProducts": 0,
     "genericCollectionsRejected": 24,
-    "multiBrandCollectionsRejected": 35
+    "multiBrandCollectionsRejected": 34
   },
   "relationMapping": {
-    "relationMappedProducts": 150,
-    "relationUnmappedProducts": 945,
+    "relationMappedProducts": 147,
+    "relationUnmappedProducts": 897,
     "relationGroups": 17,
     "relationGroupsWith3PlusProducts": 17,
     "ambiguousRelationProducts": 0,
     "genericCollectionsRejected": 24,
-    "multiBrandCollectionsRejected": 35,
+    "multiBrandCollectionsRejected": 34,
     "anomalyCollectionsRejected": 0,
-    "undersizedCollectionsRejected": 14,
+    "undersizedCollectionsRejected": 15,
     "safeCandidateCollections": 17,
     "groups": [
       {
@@ -141,8 +141,8 @@
         "collectionTitle": "Bareeze Fully Emb Rice Karandi Lawn 2PC",
         "collectionHandle": "bareeze-fully-emb-rice-karandi-lawn-2pc",
         "brand": "Bareeze",
-        "products": 20,
-        "available": 20,
+        "products": 19,
+        "available": 19,
         "productCodes": [
           "BAREEZE-CREAM-RK-LWN-07",
           "BAREEZE-GRAY-RK-LWN-02",
@@ -159,7 +159,6 @@
           "BAREEZE-RC-V15-2026-DD-05",
           "BAREEZE-RC-V4-2026-DD-02",
           "BAREEZE-RC-V4-2026-DD-03",
-          "BAREEZE-RC-V4-2026-DD-04",
           "BAREEZE-RC-V5-2026-DD-02",
           "BAREEZE-RC-V5-2026-DD-05",
           "BAREEZE-SKIN-RK-LWN-10",
@@ -368,10 +367,9 @@
         "collectionTitle": "Raqs By Uneq Digital Printed Slub Khaddar 3PC",
         "collectionHandle": "raqs-by-uneq-digital-printed-slub-khaddar-3pc",
         "brand": "Uneq",
-        "products": 5,
-        "available": 5,
+        "products": 4,
+        "available": 4,
         "productCodes": [
-          "RAQS-UNEQ-KHD-V4-3P-14307",
           "RAQS-UNEQ-KHD-V4-3P-14346",
           "RAQS-UNEQ-KHD-V4-3P-15421",
           "RAQS-UNEQ-KHD-V4-3P-15422",
@@ -419,14 +417,13 @@
         "collectionTitle": "Rung-o-Roop By Anaya Noor Heavy Emb Khaddar With Printed Jacquard Shawls 3PC",
         "collectionHandle": "rung-o-roop-by-anaya-noor-heavy-emb-khaddar-with-printed-jacquard-shawls-3pc",
         "brand": "Anaya Noor",
-        "products": 10,
-        "available": 10,
+        "products": 9,
+        "available": 9,
         "productCodes": [
           "RUNG-O-ROOP-ANAYANOOR-W26-AN01",
           "RUNG-O-ROOP-ANAYANOOR-W26-AN02",
           "RUNG-O-ROOP-ANAYANOOR-W26-AN03",
           "RUNG-O-ROOP-ANAYANOOR-W26-AN04",
-          "RUNG-O-ROOP-ANAYANOOR-W26-AN05",
           "RUNG-O-ROOP-ANAYANOOR-W26-AN06",
           "RUNG-O-ROOP-ANAYANOOR-W26-AN07",
           "RUNG-O-ROOP-ANAYANOOR-W26-AN08",
@@ -437,33 +434,13 @@
     ]
   },
   "exclusionReasons": {
-    "garment-size-variants": 201,
-    "ready-to-wear-or-stitched-signal": 199,
-    "menswear-signal": 128,
     "semi-stitched-supplier-description": 26,
-    "single-piece-not-approved-suit-scope": 18
+    "garment-size-variants": 199,
+    "ready-to-wear-or-stitched-signal": 197,
+    "menswear-signal": 123,
+    "single-piece-not-approved-suit-scope": 16
   },
   "duplicateSourceCodes": [
-    {
-      "code": "RANG-E-SERMA-SAR-10",
-      "records": 2,
-      "selectedSourceProductId": "15520859160947",
-      "selectedSourcePrice": 6060,
-      "priceSourceProductId": "15427972956531",
-      "canonicalSourcePrice": 4120,
-      "selectedPublishedAt": "2026-08-28T16:13:59+05:00",
-      "sourceProductIds": [
-        "15427972956531",
-        "15520859160947"
-      ],
-      "sourcePrices": [
-        4120,
-        6060
-      ],
-      "pricingClasses": [
-        "embroidered"
-      ]
-    },
     {
       "code": "RANG-E-SERMA-SAR-13",
       "records": 2,
@@ -475,6 +452,26 @@
       "sourceProductIds": [
         "15427972858227",
         "15520859226483"
+      ],
+      "sourcePrices": [
+        4120,
+        6060
+      ],
+      "pricingClasses": [
+        "embroidered"
+      ]
+    },
+    {
+      "code": "RANG-E-SERMA-SAR-10",
+      "records": 2,
+      "selectedSourceProductId": "15520859160947",
+      "selectedSourcePrice": 6060,
+      "priceSourceProductId": "15427972956531",
+      "canonicalSourcePrice": 4120,
+      "selectedPublishedAt": "2026-08-28T16:13:59+05:00",
+      "sourceProductIds": [
+        "15427972956531",
+        "15520859160947"
       ],
       "sourcePrices": [
         4120,
@@ -626,8 +623,8 @@
       "id": "704735740275",
       "title": "Summer 2026 Untitched Daily Wear",
       "handle": "summer-2026-untitched-daily-wear",
-      "reportedProducts": 118,
-      "fetchedProducts": 45,
+      "reportedProducts": 113,
+      "fetchedProducts": 40,
       "anomaly": null
     },
     {
@@ -650,135 +647,38 @@
       "id": "701074997619",
       "title": "Summer Unstitched Daily Wear Printed 3pc",
       "handle": "unstitched-daily-wear-printed-3pc",
-      "reportedProducts": 42,
-      "fetchedProducts": 9,
+      "reportedProducts": 39,
+      "fetchedProducts": 6,
+      "anomaly": null
+    },
+    {
+      "id": "701023584627",
+      "title": "Two Piece Embroidered Summer Collection",
+      "handle": "two-piece-embroidered-summer-collection",
+      "reportedProducts": 84,
+      "fetchedProducts": 41,
       "anomaly": null
     },
     {
       "id": "704567542131",
       "title": "Winter Unstitched Daily Wear Embroidered 2pc",
       "handle": "winter-unstitched-daily-wear-embroidered-2pc",
-      "reportedProducts": 59,
-      "fetchedProducts": 25,
+      "reportedProducts": 57,
+      "fetchedProducts": 23,
       "anomaly": null
     }
   ],
   "includedSamples": [
     {
-      "id": "15583363989875",
-      "title": "Falak By Feroza Luxury Embroidered Staple 3PC",
-      "vendor": "Feroza",
-      "category": "Luxury",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "Luxury Unstitch",
-        "New Arrival",
-        "Three Piece Embroidered Summer Collection",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15520858898803",
-      "title": "Rang-e-Sarma By Parishay Khaddar-3PC",
-      "vendor": "Parishay",
-      "category": "Luxury",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "Luxury Parishay",
-        "LUXURY WINTER",
-        "New Arrival",
-        "Three Piece Embroidered Summer Collection",
-        "WINTER 2026",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15527773733235",
-      "title": "Bareeze Fully Emb Rice Karandi 2PC",
-      "vendor": "Bareeze",
-      "category": "Formal",
-      "pieceType": "2 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "BAREEZE",
-        "Bareeze Fully Emb Rice Karandi Lawn 2PC",
-        "New Arrival",
-        "Two Piece Embroidered Summer Collection",
-        "WINTER 2026",
-        "Winter Unstitched Daily Wear Embroidered 2pc"
-      ]
-    },
-    {
-      "id": "15637006483827",
-      "title": "Mix Brand Digital Printed Allover Khaddar 2PC",
-      "vendor": "Mix Brand",
-      "category": "Formal",
-      "pieceType": "2 Piece",
-      "pricingClass": "non-embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "New Arrival",
-        "PRINTED",
-        "Two Piece Printed Summer Collection",
-        "Unstitched Daily Wear Winter Printed 2PC",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15602655822195",
-      "title": "Anaya By Shanaya Digital Printed Stone Linen 3PC",
-      "vendor": "Shanaya",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "non-embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "Blessed Friday Sale",
-        "DD-SHANAYA",
-        "New Arrival",
-        "PRINTED",
-        "Three Piece Printed Summer Collection",
-        "Unstitched Daily Wear Winter Printed 3PC"
-      ]
-    },
-    {
-      "id": "15611249033587",
-      "title": "Mastani By Mahnur Karandi Winter'26",
+      "id": "15616238092659",
+      "title": "Kaya By Mahnur Luxury Winter'26",
       "vendor": "Mahnur",
       "category": "Luxury",
       "pieceType": "3 Piece",
       "pricingClass": "embroidered",
       "seasons": [
-        "Winter"
+        "Winter",
+        "Summer"
       ],
       "collections": [
         "11.11 Biggest Sale of the Year",
@@ -788,251 +688,7 @@
         "Luxury Unstitch",
         "Luxury Unstitched Lawn26",
         "New Arrival",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15427951395187",
-      "title": "Florent Embroidered | Lawn'26",
-      "vendor": "Florent",
-      "category": "Luxury",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "Luxury Unstitch",
-        "New Arrival",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15666764546419",
-      "title": "D-06 | Anaya Noor | Unstitched Peach Velvet Jacquard 3PC '26",
-      "vendor": "Anaya Noor",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "unknown",
-      "seasons": [
-        "Winter"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "Anaya Noor Peach Velvet Jacquard With Brosha Shawl 3PC",
-        "Jacquard Winter Collection",
-        "New Arrival",
-        "WINTER 2026",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15536678895987",
-      "title": "Vira | Viscose | Dressline",
-      "vendor": "Dressline",
-      "category": "Luxury",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "Luxury Dressline",
-        "Luxury Unstitch",
-        "LUXURY WINTER",
-        "New Arrival",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15702002925939",
-      "title": "D-04 | Malhaar | Unstitched Printed Couduroy Khaddar 3PC '26",
-      "vendor": "Malhaar",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "non-embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "New Arrival",
-        "PRINTED",
-        "Three Piece Printed Summer Collection",
-        "Unstitched Daily Wear Winter Printed 3PC",
-        "WINTER 2026",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15545790202227",
-      "title": "Sage By Mahnur | Winter'26",
-      "vendor": "Mahnur",
-      "category": "Luxury",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "LUXURY MAHNUR WINTER",
-        "New Arrival",
-        "Three Piece Embroidered Summer Collection",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15427938779507",
-      "title": "Dr Schiffli By Dr Haris Vol-03 | Lawn'26",
-      "vendor": "Dr.Haris",
-      "category": "Luxury",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "Luxury Unstitch",
-        "Mix Brands",
-        "New Arrival",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15427929768307",
-      "title": "Mushkk By Dr.Haris Luxury Organza",
-      "vendor": "Dr.Haris",
-      "category": "Luxury",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "Luxury Unstitch",
-        "Mix Brands",
-        "New Arrival",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15634859393395",
-      "title": "Saya Digital Printed Linen 3PC",
-      "vendor": "Saya",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "non-embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "New Arrival",
-        "PRINTED",
-        "Three Piece Printed Summer Collection",
-        "Unstitched Daily Wear Winter Printed 3PC",
-        "WINTER 2026",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15635688849779",
-      "title": "Kashaf By Anaya Noor Fully Emb Doriya Dhanak Volume 3PC",
-      "vendor": "Anaya Noor",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "Anaya Noor",
-        "New Arrival",
-        "Three Piece Embroidered Summer Collection",
-        "Unstitched Daily Wear Winter Embroidered 3PC",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15715367846259",
-      "title": "D-05 | Gulkari | Unstitched Emb Peach Marina 3PC '26",
-      "vendor": "Shanaya",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "DD-SHANAYA",
-        "New Arrival",
-        "Three Piece Embroidered Summer Collection",
-        "Unstitched Daily Wear Winter Embroidered 3PC",
-        "WINTER 2026",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15499388191091",
-      "title": "Carnation By Rang Rasiya Winter Edit'26",
-      "vendor": "Rang Rasiya",
-      "category": "Luxury",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "Lawn 2026",
-        "LUXURY RANG RASIYA",
-        "Luxury Unstitch",
-        "New Arrival",
-        "Rang Rasiya LifeStyle",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15605449195891",
-      "title": "Rijja By Murashe Digital Printed Slub Linen 3PC",
-      "vendor": "Murashe",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "non-embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "11.11 Biggest Sale of the Year",
-        "All Products",
-        "New Arrival",
-        "PRINTED",
-        "Three Piece Printed Summer Collection",
-        "Unstitched Daily Wear Winter Printed 3PC",
-        "WINTER 2026",
-        "Zarmeen & Emaan"
+        "Three Piece Embroidered Summer Collection"
       ]
     },
     {
@@ -1055,9 +711,238 @@
       ]
     },
     {
-      "id": "15664858562931",
-      "title": "D-04 | Aira By Shanaya | Unstitched Printed Khaddar 3PC '26",
-      "vendor": "Shanaya",
+      "id": "15638579249523",
+      "title": "Feroza Luxury Embroidered Karnadi 3PC",
+      "vendor": "Feroza",
+      "category": "Luxury",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "Luxury Feroza",
+        "New Arrival",
+        "Three Piece Embroidered Summer Collection",
+        "WINTER 2026",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15389373661555",
+      "title": "Dastaan By Sara Shahjahan Premium Chickenkari Lawn 3PC",
+      "vendor": "Noor Jahan",
+      "category": "Luxury",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "Lawn 2026",
+        "Luxury Unstitch",
+        "New Arrival",
+        "Three Piece Embroidered Summer Collection",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15530720297331",
+      "title": "The Luxe Silk By Rang Rasiya'26",
+      "vendor": "Rang Rasiya",
+      "category": "Luxury",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "LUXURY RANG RASIYA",
+        "New Arrival",
+        "Three Piece Embroidered Summer Collection",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15716618404211",
+      "title": "D-02 | Anaya Noor | Unstitched Printed Silk 3PC '26",
+      "vendor": "Anaya Noor",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "non-embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "Anaya Noor",
+        "Blessed Friday Sale",
+        "New Arrival",
+        "PRINTED",
+        "Three Piece Printed Summer Collection",
+        "Unstitched Daily Wear Winter Printed 3PC"
+      ]
+    },
+    {
+      "id": "15662100742515",
+      "title": "Mix Brand Digital Printed Allover Khaddar 2PC",
+      "vendor": "Mix Brand",
+      "category": "Formal",
+      "pieceType": "2 Piece",
+      "pricingClass": "non-embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "New Arrival",
+        "PRINTED",
+        "Two Piece Printed Summer Collection",
+        "Unstitched Daily Wear Winter Printed 2PC",
+        "WINTER 2026",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15520858997107",
+      "title": "Rang-e-Sarma By Parishay Khaddar-3PC",
+      "vendor": "Parishay",
+      "category": "Luxury",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "Luxury Parishay",
+        "LUXURY WINTER",
+        "New Arrival",
+        "Three Piece Embroidered Summer Collection",
+        "WINTER 2026",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15583363989875",
+      "title": "Falak By Feroza Luxury Embroidered Staple 3PC",
+      "vendor": "Feroza",
+      "category": "Luxury",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "Luxury Unstitch",
+        "New Arrival",
+        "Three Piece Embroidered Summer Collection",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15577447006579",
+      "title": "Monae By Tawakkal Luxury Embroidered Dhanak Volume 3PC",
+      "vendor": "Tawakkal",
+      "category": "Luxury",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "Luxury Tawakkal",
+        "LUXURY TAWAKKAL",
+        "Luxury Unstitch",
+        "New Arrival",
+        "Three Piece Embroidered Summer Collection",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15647398396275",
+      "title": "D-15421 | Raqs By Uneq | Unstitched Printed Khaddar 3PC '26",
+      "vendor": "Uneq",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "non-embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "Blessed Friday Sale",
+        "New Arrival",
+        "PRINTED",
+        "Raqs By Uneq Digital Printed Slub Khaddar 3PC",
+        "Three Piece Printed Summer Collection",
+        "Unstitched Daily Wear Winter Printed 3PC"
+      ]
+    },
+    {
+      "id": "15608590893427",
+      "title": "Sehej By Tawakkal Luxury Winter'26",
+      "vendor": "Tawakkal",
+      "category": "Luxury",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "Luxury Tawakkal",
+        "LUXURY TAWAKKAL",
+        "Luxury Unstitch",
+        "New Arrival",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15605196685683",
+      "title": "Ember By Tawakkal Luxury Chiffon'26",
+      "vendor": "Tawakkal",
+      "category": "Luxury",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "Luxury Tawakkal",
+        "LUXURY TAWAKKAL",
+        "Luxury Unstitch",
+        "New Arrival",
+        "Three Piece Embroidered Summer Collection",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15665166811507",
+      "title": "V4-D-07 | Marina Unstitched 3PC '26 | Husn-e-Janan By Paltar",
+      "vendor": "Paltar",
       "category": "Formal",
       "pieceType": "3 Piece",
       "pricingClass": "non-embroidered",
@@ -1075,12 +960,147 @@
         "WINTER 2026",
         "Zarmeen & Emaan"
       ]
+    },
+    {
+      "id": "15539106644339",
+      "title": "Rijja By Murashe Premium Printed Linen Viscose 3PC",
+      "vendor": "Murashe",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "non-embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "New Arrival",
+        "PRINTED",
+        "Three Piece Printed Summer Collection",
+        "Unstitched Daily Wear Winter Printed 3PC",
+        "WINTER 2026",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15274931519859",
+      "title": "Asra",
+      "vendor": "Hijab Omer",
+      "category": "Luxury",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "LUXURY LAWN 2026",
+        "Luxury Unstitch",
+        "Luxury Unstitched Lawn26",
+        "Mix Brands",
+        "New Arrival",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15607090250099",
+      "title": "Bareeze Embroidered Karandi 3PC",
+      "vendor": "Bareeze",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "BAREEZE",
+        "Bareeze Embroidered Karandi 3PC",
+        "New Arrival",
+        "Three Piece Embroidered Summer Collection",
+        "WINTER 2026",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15611142013299",
+      "title": "Omre Vol-203 Printed & Emb Slub Viscose With Chiffon",
+      "vendor": "Omre",
+      "category": "Luxury",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "LUXURY OMRE",
+        "New Arrival",
+        "Three Piece Embroidered Summer Collection",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15607088054643",
+      "title": "Bareeze Embroidered Karandi 3PC",
+      "vendor": "Bareeze",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "BAREEZE",
+        "Bareeze Embroidered Karandi 3PC",
+        "New Arrival",
+        "Three Piece Embroidered Summer Collection",
+        "WINTER 2026",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15622355550579",
+      "title": "Baroque Printed & Emb Khaddar 3PC",
+      "vendor": "Baroque",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "11.11 Biggest Sale of the Year",
+        "All Products",
+        "New Arrival",
+        "Three Piece Embroidered Summer Collection",
+        "Unstitched Daily Wear Winter Embroidered 3PC",
+        "WINTER 2026",
+        "Zarmeen & Emaan"
+      ]
     }
   ],
   "ambiguousSamples": [],
   "excludedSamples": [
     {
-      "id": "15599917302131",
+      "id": "15427963978099",
+      "title": "Hafsa | Organza | Dressline",
+      "vendor": "Dressline",
+      "reasons": [
+        "semi-stitched-supplier-description"
+      ]
+    },
+    {
+      "id": "15599917203827",
       "title": "Regalia Premium Printed Stitched Khaddar With Printed Trouser 3PC",
       "vendor": "Regalia",
       "reasons": [
@@ -1089,7 +1109,7 @@
       ]
     },
     {
-      "id": "15488208830835",
+      "id": "15488208765299",
       "title": "Khaadi Plain Embroidered Stitched Lawn 3PC",
       "vendor": "Khaadi",
       "reasons": [
@@ -1098,16 +1118,8 @@
       ]
     },
     {
-      "id": "15629895991667",
-      "title": "Imperial By Gul Ahmed Premium Wash & Wear Menswear Suit",
-      "vendor": "Gul Ahmed",
-      "reasons": [
-        "menswear-signal"
-      ]
-    },
-    {
-      "id": "15607524327795",
-      "title": "Bin Saeed Digital Printed Khaddar Stitched 3PC",
+      "id": "15428017095027",
+      "title": "Bin Saeed Bellbottom Printed & Emb Lawn 3PC",
       "vendor": "Bin Saeed",
       "reasons": [
         "garment-size-variants",
@@ -1115,8 +1127,16 @@
       ]
     },
     {
-      "id": "15625820242291",
-      "title": "Bin Saeed Digital Printed Airline Long Khaddar Stitched 3PC",
+      "id": "15638838772083",
+      "title": "D-01 | J. | Wash & Wear Menswear Suit",
+      "vendor": "J.",
+      "reasons": [
+        "menswear-signal"
+      ]
+    },
+    {
+      "id": "15643314323827",
+      "title": "Bin Saeed Printed Khaddar Vol-03 Stitched Winter'26",
       "vendor": "Bin Saeed",
       "reasons": [
         "garment-size-variants",
@@ -1124,16 +1144,8 @@
       ]
     },
     {
-      "id": "15713851244915",
-      "title": "D-04 | Bareeze | Mens Kashmiri Wool Shawl",
-      "vendor": "Bareeze",
-      "reasons": [
-        "menswear-signal"
-      ]
-    },
-    {
-      "id": "15583431590259",
-      "title": "Jahan Ara By Nishat Premium Stitched Bana Dora Viscose 3PC",
+      "id": "15433431220595",
+      "title": "Mirari Digital Printed Stitched Lawn 3PC",
       "vendor": "Mirari",
       "reasons": [
         "garment-size-variants",
@@ -1141,138 +1153,30 @@
       ]
     },
     {
-      "id": "15427933110643",
-      "title": "Shazmin | Organza | Dressline",
-      "vendor": "Dressline",
+      "id": "15428017062259",
+      "title": "Bin Saeed Bellbottom Printed & Emb Lawn 3PC",
+      "vendor": "Bin Saeed",
       "reasons": [
-        "semi-stitched-supplier-description"
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
       ]
     },
     {
-      "id": "15427937632627",
-      "title": "Seher Gul | Organza | Dressline",
-      "vendor": "Dressline",
+      "id": "15583431819635",
+      "title": "Imrozia Risen Premium Stitched Bana Dora Viscose Volume 3PC",
+      "vendor": "Mirari",
       "reasons": [
-        "semi-stitched-supplier-description"
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
       ]
     },
     {
-      "id": "15599919432051",
+      "id": "15599916712307",
       "title": "Regalia Premium Printed Stitched Khaddar With Plain Trouser 3PC",
       "vendor": "Regalia",
       "reasons": [
         "garment-size-variants",
         "ready-to-wear-or-stitched-signal"
-      ]
-    },
-    {
-      "id": "15631787819379",
-      "title": "Narmin By Narkins Digital Printed Khaddar 3PC",
-      "vendor": "Narmin",
-      "reasons": [
-        "garment-size-variants",
-        "ready-to-wear-or-stitched-signal"
-      ]
-    },
-    {
-      "id": "15628910428531",
-      "title": "Toyobo Gold By Sapphire Premium Wash & Wear Menswear Suit",
-      "vendor": "Sapphire",
-      "reasons": [
-        "menswear-signal"
-      ]
-    },
-    {
-      "id": "15651602268531",
-      "title": "Limelight – The Cozy Edit Woolen Staller",
-      "vendor": "Limelight",
-      "reasons": [
-        "single-piece-not-approved-suit-scope"
-      ]
-    },
-    {
-      "id": "15638839558515",
-      "title": "D-12 | J. | Wash & Wear Menswear Suit",
-      "vendor": "J.",
-      "reasons": [
-        "menswear-signal"
-      ]
-    },
-    {
-      "id": "15427943235955",
-      "title": "Chamkili | Organza | Dressline |",
-      "vendor": "Dressline",
-      "reasons": [
-        "semi-stitched-supplier-description"
-      ]
-    },
-    {
-      "id": "15428015784307",
-      "title": "Sapphire Fancy Jacquard Cotton Emb 3PC",
-      "vendor": "Sapphire",
-      "reasons": [
-        "garment-size-variants",
-        "ready-to-wear-or-stitched-signal"
-      ]
-    },
-    {
-      "id": "15488207847795",
-      "title": "Khaadi Plain Embroidered Stitched Lawn 2PC",
-      "vendor": "Khaadi",
-      "reasons": [
-        "garment-size-variants",
-        "ready-to-wear-or-stitched-signal"
-      ]
-    },
-    {
-      "id": "15643316388211",
-      "title": "Regalia Printed Stitched Khaddar Vol-02 Winter'26",
-      "vendor": "Regalia",
-      "reasons": [
-        "garment-size-variants",
-        "ready-to-wear-or-stitched-signal"
-      ]
-    },
-    {
-      "id": "15488207520115",
-      "title": "Khaadi Plain Embroidered Stitched Lawn 2PC",
-      "vendor": "Khaadi",
-      "reasons": [
-        "garment-size-variants",
-        "ready-to-wear-or-stitched-signal"
-      ]
-    },
-    {
-      "id": "15607524688243",
-      "title": "Narmin By Narkins Digital Printed Khaddar 3PC",
-      "vendor": "Narmin",
-      "reasons": [
-        "garment-size-variants",
-        "ready-to-wear-or-stitched-signal"
-      ]
-    },
-    {
-      "id": "15713851474291",
-      "title": "D-10 | Bareeze | Mens Kashmiri Wool Shawl",
-      "vendor": "Bareeze",
-      "reasons": [
-        "menswear-signal"
-      ]
-    },
-    {
-      "id": "15715532145011",
-      "title": "D-04 | Dynasty | Mens Lamb Wool Shawl",
-      "vendor": "Dynasty",
-      "reasons": [
-        "menswear-signal"
-      ]
-    },
-    {
-      "id": "15635837124979",
-      "title": "D-01 | Gul Ahmed | Wash & Wear Menswear Suit",
-      "vendor": "Gul Ahmed",
-      "reasons": [
-        "menswear-signal"
       ]
     },
     {
@@ -1284,8 +1188,146 @@
       ]
     },
     {
-      "id": "15521911701875",
-      "title": "Maria B Premium Plain Emb Linen 3PC",
+      "id": "15488207978867",
+      "title": "Khaadi Plain Embroidered Stitched Lawn 2PC",
+      "vendor": "Khaadi",
+      "reasons": [
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
+      ]
+    },
+    {
+      "id": "15643316126067",
+      "title": "Regalia Printed Stitched Khaddar Vol-02 Winter'26",
+      "vendor": "Regalia",
+      "reasons": [
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
+      ]
+    },
+    {
+      "id": "15643316224371",
+      "title": "Regalia WInter 2026 Vol-02 Premium Printed Stitched Khaddar With Printed Trouser 3PC",
+      "vendor": "DawoodDesigner",
+      "reasons": [
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
+      ]
+    },
+    {
+      "id": "15638838739315",
+      "title": "D-02 | J. | Wash & Wear Menswear Suit",
+      "vendor": "J.",
+      "reasons": [
+        "menswear-signal"
+      ]
+    },
+    {
+      "id": "15428014571891",
+      "title": "Bin Saeed Digital Printed Lawn 3PC",
+      "vendor": "Bin Saeed",
+      "reasons": [
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
+      ]
+    },
+    {
+      "id": "15488208241011",
+      "title": "Khaadi Plain Embroidered Stitched Lawn 2PC",
+      "vendor": "Khaadi",
+      "reasons": [
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
+      ]
+    },
+    {
+      "id": "15643311604083",
+      "title": "Murashe Printed Khaddar Vol-01 Winter'26",
+      "vendor": "Murashe",
+      "reasons": [
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
+      ]
+    },
+    {
+      "id": "15635837157747",
+      "title": "D-04 | Gul Ahmed | Wash & Wear Menswear Suit",
+      "vendor": "Gul Ahmed",
+      "reasons": [
+        "menswear-signal"
+      ]
+    },
+    {
+      "id": "15643317502323",
+      "title": "Regalia Printed Stitched Khaddar Vol-02 Winter'26",
+      "vendor": "Regalia",
+      "reasons": [
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
+      ]
+    },
+    {
+      "id": "15731466961267",
+      "title": "D-14 | Themes | Stitched Vol - 2 Printed Khaddar 3PC '26",
+      "vendor": "Themes",
+      "reasons": [
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
+      ]
+    },
+    {
+      "id": "15635837124979",
+      "title": "D-01 | Gul Ahmed | Wash & Wear Menswear Suit",
+      "vendor": "Gul Ahmed",
+      "reasons": [
+        "menswear-signal"
+      ]
+    },
+    {
+      "id": "15638839034227",
+      "title": "D-05 | J. | Wash & Wear Menswear Suit",
+      "vendor": "J.",
+      "reasons": [
+        "menswear-signal"
+      ]
+    },
+    {
+      "id": "15427937632627",
+      "title": "Seher Gul | Organza | Dressline",
+      "vendor": "Dressline",
+      "reasons": [
+        "semi-stitched-supplier-description"
+      ]
+    },
+    {
+      "id": "15638839624051",
+      "title": "D-13 | J. | Wash & Wear Menswear Suit",
+      "vendor": "J.",
+      "reasons": [
+        "menswear-signal"
+      ]
+    },
+    {
+      "id": "15643311931763",
+      "title": "Murashe Printed Khaddar Vol-01 Winter'26",
+      "vendor": "Murashe",
+      "reasons": [
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
+      ]
+    },
+    {
+      "id": "15428011950451",
+      "title": "Sapphire Luxury Embroidered Lawn 3PC",
+      "vendor": "Sapphire",
+      "reasons": [
+        "garment-size-variants",
+        "ready-to-wear-or-stitched-signal"
+      ]
+    },
+    {
+      "id": "15611687600499",
+      "title": "Mirari | Stitched Embroidered Linen Viscose 3PC '26",
       "vendor": "Mirari",
       "reasons": [
         "garment-size-variants",
@@ -1293,44 +1335,20 @@
       ]
     },
     {
-      "id": "15631787917683",
-      "title": "Narmin By Narkins Digital Printed Khaddar 3PC",
-      "vendor": "Narmin",
+      "id": "15629895762291",
+      "title": "Imperial By Gul Ahmed Premium Wash & Wear Menswear Suit",
+      "vendor": "Gul Ahmed",
+      "reasons": [
+        "menswear-signal"
+      ]
+    },
+    {
+      "id": "15643316388211",
+      "title": "Regalia Printed Stitched Khaddar Vol-02 Winter'26",
+      "vendor": "Regalia",
       "reasons": [
         "garment-size-variants",
         "ready-to-wear-or-stitched-signal"
-      ]
-    },
-    {
-      "id": "15638839689587",
-      "title": "D-14 | J. | Wash & Wear Menswear Suit",
-      "vendor": "J.",
-      "reasons": [
-        "menswear-signal"
-      ]
-    },
-    {
-      "id": "15635836797299",
-      "title": "D-04 | Alkaram | Wash & Wear Menswear Suit",
-      "vendor": "Alkaram",
-      "reasons": [
-        "menswear-signal"
-      ]
-    },
-    {
-      "id": "15427952181619",
-      "title": "Aira | Organza | Dressline",
-      "vendor": "Dressline",
-      "reasons": [
-        "semi-stitched-supplier-description"
-      ]
-    },
-    {
-      "id": "15713851048307",
-      "title": "D-01 | Bareeze | Mens Kashmiri Wool Shawl",
-      "vendor": "Bareeze",
-      "reasons": [
-        "menswear-signal"
       ]
     }
   ]

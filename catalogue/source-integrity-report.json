@@ -1,22 +1,22 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-13T04:32:10.458Z",
+  "generatedAt": "2026-12-14T03:48:43.993Z",
   "summary": {
-    "products": 1095,
-    "available": 926,
-    "formal": 701,
-    "luxury": 394,
+    "products": 1044,
+    "available": 874,
+    "formal": 653,
+    "luxury": 391,
     "priceOnEnquiry": 6,
-    "metaFeedProducts": 1089,
-    "canonicalBrands": 77,
+    "metaFeedProducts": 1038,
+    "canonicalBrands": 71,
     "aliasCorrections": 18,
     "duplicateCodes": 0,
     "duplicatePaths": 0,
     "duplicateNames": 24,
     "classificationConflicts": 0,
     "unspecifiedPieces": 0,
-    "removedProducts": 5098,
-    "newlyRemovedProducts": 58,
+    "removedProducts": 5149,
+    "newlyRemovedProducts": 51,
     "supplierRefreshUsed": true
   },
   "aliasCorrections": [
@@ -31,12 +31,17 @@
       "canonicalBrand": "Other designs"
     },
     {
-      "code": "IMP-EMBCK-PURP-2P-ABR-19",
+      "code": "IMP-EMBCK-PISTA-2P-ABR-19",
       "sourceBrand": "lmported",
       "canonicalBrand": "Imported"
     },
     {
       "code": "IMP-EMBCK-TPINK-2P-ABR-19",
+      "sourceBrand": "lmported",
+      "canonicalBrand": "Imported"
+    },
+    {
+      "code": "IMP-EMBCK-PURP-2P-ABR-19",
       "sourceBrand": "lmported",
       "canonicalBrand": "Imported"
     },
@@ -51,22 +56,17 @@
       "canonicalBrand": "Imported"
     },
     {
-      "code": "IMP-EMBCK-PISTA-2P-ABR-19",
-      "sourceBrand": "lmported",
-      "canonicalBrand": "Imported"
-    },
-    {
-      "code": "IMP-EMBCK-LJAMN-2P-ABR-05",
-      "sourceBrand": "lmported",
-      "canonicalBrand": "Imported"
-    },
-    {
       "code": "IMP-EMBCK-PISTA-2P-ABR-05",
       "sourceBrand": "lmported",
       "canonicalBrand": "Imported"
     },
     {
       "code": "IMP-EMBCK-TPNK-2P-ABR-05",
+      "sourceBrand": "lmported",
+      "canonicalBrand": "Imported"
+    },
+    {
+      "code": "IMP-EMBCK-LJAMN-2P-ABR-05",
       "sourceBrand": "lmported",
       "canonicalBrand": "Imported"
     },
@@ -140,7 +140,7 @@
     },
     {
       "value": "bareeze embroidered karandi 3pc — 4",
-      "count": 9
+      "count": 8
     },
     {
       "value": "bareeze embroidered karandi 3pc — 5",
@@ -168,7 +168,7 @@
     },
     {
       "value": "bareeze fully emb rice karandi 2pc — 4",
-      "count": 3
+      "count": 2
     },
     {
       "value": "bareeze fully emb rice karandi 2pc — 5",
@@ -214,294 +214,259 @@
   "classificationConflicts": [],
   "newlyRemovedProducts": [
     {
-      "code": "ANAYA-SHN-LINEN-V259-3P-02",
-      "name": "Anaya Digital Printed Linen 3PC — 2",
-      "path": "products/anaya-shn-linen-v259-3p-02-anaya-digital-printed-linen-3pc/"
+      "code": "MUSHQ-EMB-LWN-3P-1860",
+      "name": "Mushq Embroidered Lawn 3PC — 1860",
+      "path": "products/mushq-emb-lwn-3p-1860-mushq-embroidered-lawn-3pc/"
     },
     {
-      "code": "FABIHA-FERO-BDLIN-V3-3P-05",
-      "name": "Fabiha By Feroza Digital Printed Bana Dora Staple Linen 3PC — 5",
-      "path": "products/fabiha-fero-bdlin-v3-3p-05-fabiha-by-feroza-digital-printed-bana-dora-staple-linen-3pc/"
+      "code": "SLUB-KHADDAR-EMBROIDERED-A03",
+      "name": "Sapphire Printed Slub Khaddar With Emb Patches 3PC — 3",
+      "path": "products/slub-khaddar-embroidered-a03-sapphire-printed-slub-khaddar-with-emb-patches-3pc/"
     },
     {
-      "code": "MIXBRAND-PRNKHD-2P-BL-280",
-      "name": "Mix Brand Digital Printed Allover Khaddar 2PC — 280",
-      "path": "products/mixbrand-prnkhd-2p-bl-280-mix-brand-digital-printed-allover-khaddar-2pc/"
+      "code": "BAREEZE-RC-V4-2026-DD-04",
+      "name": "Bareeze Fully Emb Rice Karandi 2PC — 4",
+      "path": "products/bareeze-rc-v4-2026-dd-04-bareeze-fully-emb-rice-karandi-2pc/"
     },
     {
-      "code": "ZELBURY-3PLIN-V1-AHMD-X20542",
-      "name": "Zellbury Digital Printed Fancy Linen 3PC — X20542",
-      "path": "products/zelbury-3plin-v1-ahmd-x20542-zellbury-digital-printed-fancy-linen-3pc/"
+      "code": "VICTORIA-OMRE-VLVT-V208-03",
+      "name": "Victoria By Omre Luxury Printed Velvet'26 — 3",
+      "path": "products/victoria-omre-vlvt-v208-03-victoria-by-omre-luxury-printed-velvet-26/"
     },
     {
-      "code": "ZESH-PRNVISC-V1-3P-HM-15",
-      "name": "Zesh Digital Printed Linen Viscose 3PC — 15",
-      "path": "products/zesh-prnvisc-v1-3p-hm-15-zesh-digital-printed-linen-viscose-3pc/"
+      "code": "MASTANI-PRSHY-KRND-MS-05",
+      "name": "Mastani By Mahnur Karandi Winter'26 — MS-05",
+      "path": "products/mastani-prshy-krnd-ms-05-mastani-by-mahnur-karandi-winter-26/"
     },
     {
-      "code": "FASANA-SHN-DHN-MUST-3P-02",
-      "name": "Fasana By Shanaya Plain Emb Dhanak 3PC — 2",
-      "path": "products/fasana-shn-dhn-must-3p-02-fasana-by-shanaya-plain-emb-dhanak-3pc/"
+      "code": "MASTANI-PRSHY-KRND-MS-06",
+      "name": "Mastani By Mahnur Karandi Winter'26 — MS-06",
+      "path": "products/mastani-prshy-krnd-ms-06-mastani-by-mahnur-karandi-winter-26/"
     },
     {
-      "code": "AN-DHNK-KCHATNKA-RED-DK-01",
-      "name": "Anaya Noor Pashmina With Kacha tanka Shawl 3PC — 1",
-      "path": "products/an-dhnk-kchatnka-red-dk-01-anaya-noor-pashmina-with-kacha-tanka-shawl-3pc/"
+      "code": "NISHA-SHN-LIN-V308-3P-04",
+      "name": "Nisha By Shanaya Digital Printed Stone Linen 3PC — 4",
+      "path": "products/nisha-shn-lin-v308-3p-04-nisha-by-shanaya-digital-printed-stone-linen-3pc/"
     },
     {
-      "code": "MAHROSH-PLTR-LIN-V3-3P-08",
-      "name": "Mahrosh By Paltar Luxury Model Linen 3PC — 8",
-      "path": "products/mahrosh-pltr-lin-v3-3p-08-mahrosh-by-paltar-luxury-model-linen-3pc/"
+      "code": "MPRINT-EMB-KHD-EHS-D164-1115",
+      "name": "M.Prints By Maria B Emb Khaddar With Patches 3PC — D164-1115",
+      "path": "products/mprint-emb-khd-ehs-d164-1115-m-prints-by-maria-b-emb-khaddar-with-patches-3pc/"
     },
     {
-      "code": "SAPHIRE-JAQVISC-V2-3P-AC-06",
-      "name": "Sapphire Jacquard Viscose 3PC — 6",
-      "path": "products/saphire-jaqvisc-v2-3p-ac-06-sapphire-jacquard-viscose-3pc/"
+      "code": "NUREH-EMB-KHD-EHS-D152-1107",
+      "name": "Nureh Emb Khaddar With Patches 3PC — D152-1107",
+      "path": "products/nureh-emb-khd-ehs-d152-1107-nureh-emb-khaddar-with-patches-3pc/"
     },
     {
-      "code": "ZESH-PRNVISC-V2-3P-HM-12",
-      "name": "Zesh Digital Printed Viscose 3PC — 12",
-      "path": "products/zesh-prnvisc-v2-3p-hm-12-zesh-digital-printed-viscose-3pc/"
+      "code": "SAPPH-EMB-KHD-EHS-D152-1105",
+      "name": "Sapphire Emb Khaddar With Patches 3PC — D152-1105",
+      "path": "products/sapph-emb-khd-ehs-d152-1105-sapphire-emb-khaddar-with-patches-3pc/"
     },
     {
-      "code": "RAQS-UNEQ-KHD-V1-3P-14181",
-      "name": "D-14181 | Raqs By Uneq | Unstitched Printed Khaddar 3PC '26 — 14181",
-      "path": "products/raqs-uneq-khd-v1-3p-14181-d-14181-raqs-by-uneq-unstitched-printed-khaddar-3pc-26/"
+      "code": "RIJJA-PRN-KHD-V6-3P-09",
+      "name": "Rijja By Murashe Digital Printed Khaddar 3PC — 9",
+      "path": "products/rijja-prn-khd-v6-3p-09-rijja-by-murashe-digital-printed-khaddar-3pc/"
     },
     {
-      "code": "RAQS-UNEQ-KHD-V1-3P-14385",
-      "name": "Raqs By Uneq Digital Printed Slub Khaddar 3PC — 14385",
-      "path": "products/raqs-uneq-khd-v1-3p-14385-raqs-by-uneq-digital-printed-slub-khaddar-3pc/"
+      "code": "JADE-FIRDOUS-PRINT-W-26-D04",
+      "name": "Jade By Firdous Digital Printed Khaddar 3PC — 4",
+      "path": "products/jade-firdous-print-w-26-d04-jade-by-firdous-digital-printed-khaddar-3pc/"
     },
     {
-      "code": "PANACHE-PRSHY-3P-CHE-10",
-      "name": "Panache By Parishay Winter'26 — CHE-10",
-      "path": "products/panache-prshy-3p-che-10-panache-by-parishay-winter-26/"
+      "code": "SAFINA-KHD-V1-3P-HM-42",
+      "name": "D-42 | Safina | Unstitched Printed Khaddar 3PC '26 — 42",
+      "path": "products/safina-khd-v1-3p-hm-42-d-42-safina-unstitched-printed-khaddar-3pc-26/"
     },
     {
-      "code": "MASTANI-PRSHY-KRND-MS-09",
-      "name": "Mastani By Mahnur Karandi Winter'26 — MS-09",
-      "path": "products/mastani-prshy-krnd-ms-09-mastani-by-mahnur-karandi-winter-26/"
+      "code": "MIXBRAND-PRNKHD-2P-BL-775",
+      "name": "Mix Brand Digital Printed Allover Khaddar 2PC — 775",
+      "path": "products/mixbrand-prnkhd-2p-bl-775-mix-brand-digital-printed-allover-khaddar-2pc/"
     },
     {
-      "code": "KHADI-LIN-V1-3P-HM-SS2437A",
-      "name": "Khaadi Digital Printed Linen 3PC — SS2437A",
-      "path": "products/khadi-lin-v1-3p-hm-ss2437a-khaadi-digital-printed-linen-3pc/"
+      "code": "MIXBRAND-PRNKHD-2P-BL-781",
+      "name": "Mix Brand Digital Printed Allover Khaddar 2PC — 781",
+      "path": "products/mixbrand-prnkhd-2p-bl-781-mix-brand-digital-printed-allover-khaddar-2pc/"
     },
     {
-      "code": "MIXBRAND-PRNKHD-2P-BL-547",
-      "name": "Mix Brand Digital Printed Allover Khaddar 2PC — 547",
-      "path": "products/mixbrand-prnkhd-2p-bl-547-mix-brand-digital-printed-allover-khaddar-2pc/"
+      "code": "MIXBRAND-PRNKHD-2P-BL-804",
+      "name": "Mix Brand Digital Printed Allover Khaddar 2PC — 804",
+      "path": "products/mixbrand-prnkhd-2p-bl-804-mix-brand-digital-printed-allover-khaddar-2pc/"
     },
     {
-      "code": "MIXBRAND-PRNKHD-2P-BL-638",
-      "name": "Mix Brand Digital Printed Allover Khaddar 2PC — 638",
-      "path": "products/mixbrand-prnkhd-2p-bl-638-mix-brand-digital-printed-allover-khaddar-2pc/"
+      "code": "ANAYA-MIXLOT-DHNK-JLALCUT-07",
+      "name": "Anaya Noor Plain Emb Dhanak Marina With Velvet Stripe Shawl 3PC — 7",
+      "path": "products/anaya-mixlot-dhnk-jlalcut-07-anaya-noor-plain-emb-dhanak-marina-with-velvet-stripe-shawl-3pc/"
     },
     {
-      "code": "SAFINA-KHD-V1-3P-HM-43",
-      "name": "D-43 | Safina | Unstitched Printed Khaddar 3PC '26 — 43",
-      "path": "products/safina-khd-v1-3p-hm-43-d-43-safina-unstitched-printed-khaddar-3pc-26/"
+      "code": "GULAHMED-KHD-V666-AHMD-8197",
+      "name": "Gul Ahmed Digital Printed Khaddar 3PC — 8197",
+      "path": "products/gulahmed-khd-v666-ahmd-8197-gul-ahmed-digital-printed-khaddar-3pc/"
     },
     {
-      "code": "SAFINA-KHD-V1-3P-HM-10",
-      "name": "D-10 | Safina | Unstitched Printed Khaddar 3PC '26 — 10",
-      "path": "products/safina-khd-v1-3p-hm-10-d-10-safina-unstitched-printed-khaddar-3pc-26/"
+      "code": "MIXBRAND-PRNKHD-2P-BL-858",
+      "name": "Mix Brand Digital Printed Allover Khaddar 2PC — 858",
+      "path": "products/mixbrand-prnkhd-2p-bl-858-mix-brand-digital-printed-allover-khaddar-2pc/"
     },
     {
-      "code": "SAFINA-KHD-V1-3P-HM-39",
-      "name": "Safina Digital Printed Khaddar 3PC — 39",
-      "path": "products/safina-khd-v1-3p-hm-39-safina-digital-printed-khaddar-3pc/"
-    },
-    {
-      "code": "COCO-W26LIN-V1-HM-MAHORI-1",
-      "name": "Coco By Zara Shahjahan Digital Printed Linen 3PC — 1",
-      "path": "products/coco-w26lin-v1-hm-mahori-1-coco-by-zara-shahjahan-digital-printed-linen-3pc/"
-    },
-    {
-      "code": "HESTIA-TWKL-PEACH-6827",
-      "name": "Hestia By Tawakkal Luxury Embroidered Leather Peach Vol — 6827",
-      "path": "products/hestia-twkl-peach-6827-hestia-by-tawakkal-luxury-embroidered-leather-peach-vol/"
-    },
-    {
-      "code": "MIXBRAND-PRNKHD-2P-BL-795",
-      "name": "Mix Brand Digital Printed Allover Khaddar 2PC — 795",
-      "path": "products/mixbrand-prnkhd-2p-bl-795-mix-brand-digital-printed-allover-khaddar-2pc/"
-    },
-    {
-      "code": "MASHAIM-KRNDI-V2-3P-HM-03",
-      "name": "Mashaim Digital Printed Karandi 3PC — 3",
-      "path": "products/mashaim-krndi-v2-3p-hm-03-mashaim-digital-printed-karandi-3pc/"
-    },
-    {
-      "code": "MASHAIM-KRNDI-V2-3P-HM-07",
-      "name": "Mashaim Digital Printed Karandi 3PC — 7",
-      "path": "products/mashaim-krndi-v2-3p-hm-07-mashaim-digital-printed-karandi-3pc/"
-    },
-    {
-      "code": "AN-JAQVLVT-PECH-3P-AA-01",
-      "name": "D-01 | Anaya Noor | Unstitched Peach Velvet Jacquard 3PC '26 — 1",
-      "path": "products/an-jaqvlvt-pech-3p-aa-01-d-01-anaya-noor-unstitched-peach-velvet-jacquard-3pc-26/"
-    },
-    {
-      "code": "MAUSUM-W26KHD-V1-3P-HM-AREZU-1",
-      "name": "D-01 | Unstitched Printed Khaddar 3PC '26 | Mausummery — 1",
-      "path": "products/mausum-w26khd-v1-3p-hm-arezu-1-d-01-unstitched-printed-khaddar-3pc-26-mausummery/"
-    },
-    {
-      "code": "MIXBRAND-PRNKHD-2P-BL-883",
-      "name": "Mix Brand Digital Printed Allover Khaddar 2PC — 883",
-      "path": "products/mixbrand-prnkhd-2p-bl-883-mix-brand-digital-printed-allover-khaddar-2pc/"
-    },
-    {
-      "code": "BRZE-EMB-KRNDI-V27-3P-DLWR-02",
-      "name": "Bareeze Embroidered Karandi 3PC — 2",
-      "path": "products/brze-emb-krndi-v27-3p-dlwr-02-bareeze-embroidered-karandi-3pc/"
-    },
-    {
-      "code": "BRZE-EMB-KRNDI-V28-3P-DLWR-02",
-      "name": "Bareeze Embroidered Karandi 3PC — 2",
-      "path": "products/brze-emb-krndi-v28-3p-dlwr-02-bareeze-embroidered-karandi-3pc/"
-    },
-    {
-      "code": "BRZE-EMB-KRNDI-V30-3P-DLWR-04",
+      "code": "BRZE-EMB-KRNDI-V28-3P-DLWR-04",
       "name": "Bareeze Embroidered Karandi 3PC — 4",
-      "path": "products/brze-emb-krndi-v30-3p-dlwr-04-bareeze-embroidered-karandi-3pc/"
+      "path": "products/brze-emb-krndi-v28-3p-dlwr-04-bareeze-embroidered-karandi-3pc/"
     },
     {
-      "code": "BRZE-EMB-KRNDI-V28-3P-DLWR-06",
-      "name": "Bareeze Embroidered Karandi 3PC — 6",
-      "path": "products/brze-emb-krndi-v28-3p-dlwr-06-bareeze-embroidered-karandi-3pc/"
+      "code": "RAQS-UNEQ-KHD-V4-3P-14307",
+      "name": "D-14307 | Raqs By Uneq | Unstitched Printed Khaddar 3PC '26 — 14307",
+      "path": "products/raqs-uneq-khd-v4-3p-14307-d-14307-raqs-by-uneq-unstitched-printed-khaddar-3pc-26/"
     },
     {
-      "code": "BINSAEED-KHD-V4-3P-HM-08",
-      "name": "D-08 | Bin Saeed | Unstitched Printed Khaddar 3PC '26 — 8",
-      "path": "products/binsaeed-khd-v4-3p-hm-08-d-08-bin-saeed-unstitched-printed-khaddar-3pc-26/"
+      "code": "NISHAT-LIN-V4-3P-PRSHY-42404214",
+      "name": "V-04 | Nishat | Unstitched Printed Linen 3PC '26 — 42404214",
+      "path": "products/nishat-lin-v4-3p-prshy-42404214-v-04-nishat-unstitched-printed-linen-3pc-26/"
     },
     {
-      "code": "RAQS-UNEQ-KHD-V4-3P-DS-02",
-      "name": "D-15422 | Raqs By Uneq | Unstitched Printed Khaddar 3PC '26 — DS-02",
-      "path": "products/raqs-uneq-khd-v4-3p-ds-02-d-15422-raqs-by-uneq-unstitched-printed-khaddar-3pc-26/"
+      "code": "IQRA-B-PURPLENATE-2P-W26-2A",
+      "name": "Iqra B Embroidered Marina Dhanak Shirt Trouser 2PC — 2",
+      "path": "products/iqra-b-purplenate-2p-w26-2a-iqra-b-embroidered-marina-dhanak-shirt-trouser-2pc/"
     },
     {
-      "code": "ROHA-ANAYANOOR-W26-3P-05",
-      "name": "D-05 | Roha By Anaya Noor |Unstitched Emb Dhanak with Plachi Shawl 3PC '26 — 5",
-      "path": "products/roha-anayanoor-w26-3p-05-d-05-roha-by-anaya-noor-unstitched-emb-dhanak-with-plachi-shawl-3pc-26/"
+      "code": "RIJJA-PRN-KHD-V8-3P-01",
+      "name": "D-01 | Unstitched Printed Khaddar 3PC '26 | Rijja By Murashe — 1",
+      "path": "products/rijja-prn-khd-v8-3p-01-d-01-unstitched-printed-khaddar-3pc-26-rijja-by-murashe/"
     },
     {
-      "code": "MEERAB-ANAYANOOR-W26-AN-01",
-      "name": "D-01 | Meerab By Anaya Noor | Unstitched Emb Staple Slub Linen 3PC '26 — 1",
-      "path": "products/meerab-anayanoor-w26-an-01-d-01-meerab-by-anaya-noor-unstitched-emb-staple-slub-linen-3pc-26/"
+      "code": "CHRZMA-DHNK-3P-EHT-2092",
+      "name": "Charizma Emb Dhanak 3PC — 2092",
+      "path": "products/chrzma-dhnk-3p-eht-2092-charizma-emb-dhanak-3pc/"
     },
     {
-      "code": "TAWAKKAL-DHANAK-MARINA-W26-TWK-06",
-      "name": "D-06 | Tawakkal | Unstitched Marina Dhanak With Jacquard Broshia Shawl 3PC '26 — 6",
-      "path": "products/tawakkal-dhanak-marina-w26-twk-06-d-06-tawakkal-unstitched-marina-dhanak-with-jacquard-broshia-shawl-3pc-26/"
+      "code": "MLHAR-KHD-V3-3P-HM-MISHAL-3",
+      "name": "D-03 | Malhaar | Unstitched Printed Couduroy Khaddar 3PC '26 — 3",
+      "path": "products/mlhar-khd-v3-3p-hm-mishal-3-d-03-malhaar-unstitched-printed-couduroy-khaddar-3pc-26/"
     },
     {
-      "code": "AN-CHINAPATTI-V1-3P-JLAL-02",
-      "name": "V-01 | Anaya Noor | Unstitched Premium China Patti 3PC '26 — 2",
-      "path": "products/an-chinapatti-v1-3p-jlal-02-v-01-anaya-noor-unstitched-premium-china-patti-3pc-26/"
+      "code": "MLHAR-KHD-V3-3P-HM-ARESHA-4",
+      "name": "D-04 | Malhaar | Unstitched Printed Couduroy Khaddar 3PC '26 — 4",
+      "path": "products/mlhar-khd-v3-3p-hm-aresha-4-d-04-malhaar-unstitched-printed-couduroy-khaddar-3pc-26/"
     },
     {
-      "code": "AN-CHINAPATTI-V6-3P-JLAL-01",
-      "name": "V-06 | Anaya Noor | Unstitched Premium China Patti 3PC '26 — 1",
-      "path": "products/an-chinapatti-v6-3p-jlal-01-v-06-anaya-noor-unstitched-premium-china-patti-3pc-26/"
+      "code": "ALKARM-KHD-V4-ST-2P-HM-32",
+      "name": "D-32 | Alkaram | Unstitched Printed Khaddar Shirt Trouser 2PC '26 — 32",
+      "path": "products/alkarm-khd-v4-st-2p-hm-32-d-32-alkaram-unstitched-printed-khaddar-shirt-trouser-2pc-26/"
     },
     {
-      "code": "AN-CHINAPATTI-V7-3P-JLAL-02",
-      "name": "V-07 | Anaya Noor | Unstitched Premium China Patti 3PC '26 — 2",
-      "path": "products/an-chinapatti-v7-3p-jlal-02-v-07-anaya-noor-unstitched-premium-china-patti-3pc-26/"
+      "code": "TAWAKKAL-DHANAK-MARINA-W26-TWK-04",
+      "name": "D-04 | Tawakkal | Unstitched Marina Dhanak With Jacquard Broshia Shawl 3PC '26 — 4",
+      "path": "products/tawakkal-dhanak-marina-w26-twk-04-d-04-tawakkal-unstitched-marina-dhanak-with-jacquard-broshia-shawl-3pc-26/"
     },
     {
-      "code": "AN-CHINAPATTI-V8-3P-JLAL-01",
-      "name": "V-08 | Anaya Noor | Unstitched Premium China Patti 3PC '26 — 1",
-      "path": "products/an-chinapatti-v8-3p-jlal-01-v-08-anaya-noor-unstitched-premium-china-patti-3pc-26/"
+      "code": "TAWAKKAL-DHANAK-MARINA-W26-TWK-05",
+      "name": "D-05 | Tawakkal | Unstitched Marina Dhanak With Jacquard Broshia Shawl 3PC '26 — 5",
+      "path": "products/tawakkal-dhanak-marina-w26-twk-05-d-05-tawakkal-unstitched-marina-dhanak-with-jacquard-broshia-shawl-3pc-26/"
     },
     {
-      "code": "ALISHBA-SHN-KHD-V331-3P-06",
-      "name": "D-06 | Alishba By Shanaya | Unstitched Khaddar 3PC '26 — 6",
-      "path": "products/alishba-shn-khd-v331-3p-06-d-06-alishba-by-shanaya-unstitched-khaddar-3pc-26/"
+      "code": "RIWAAZ-W26-KHD-V2-3P-HA-76",
+      "name": "D-76 | Riwaaz By Anaya Noor | Unstitched Printed & Emb Khaddar 3PC '26 — 76",
+      "path": "products/riwaaz-w26-khd-v2-3p-ha-76-d-76-riwaaz-by-anaya-noor-unstitched-printed-and-emb-khaddar-3pc-26/"
     },
     {
-      "code": "ZOHA-SHN-MARINA-V329-3P-06",
-      "name": "D-06 | Zoha By Shanaya | Unstitched Marina 3PC '26 — 6",
-      "path": "products/zoha-shn-marina-v329-3p-06-d-06-zoha-by-shanaya-unstitched-marina-3pc-26/"
+      "code": "RIWAAZ-W26-KHD-V2-3P-HA-77",
+      "name": "D-77 | Riwaaz By Anaya Noor | Unstitched Printed & Emb Khaddar 3PC '26 — 77",
+      "path": "products/riwaaz-w26-khd-v2-3p-ha-77-d-77-riwaaz-by-anaya-noor-unstitched-printed-and-emb-khaddar-3pc-26/"
     },
     {
-      "code": "RAQS-UNEQ-KHD-V3-3P-14416",
-      "name": "V-3 | Raqs by Uneq | Unstitched Printed Slub Khaddar 3PC '26 — 14416",
-      "path": "products/raqs-uneq-khd-v3-3p-14416-v-3-raqs-by-uneq-unstitched-printed-slub-khaddar-3pc-26/"
+      "code": "ZARYAB-SHN-KHD-V334-3P-08",
+      "name": "D-08 | Zaryab By Shanaya | Unstitched Printed Slub Khaddar 3PC '26 — 8",
+      "path": "products/zaryab-shn-khd-v334-3p-08-d-08-zaryab-by-shanaya-unstitched-printed-slub-khaddar-3pc-26/"
     },
     {
-      "code": "RAQS-UNEQ-KHD-V3-3P-14452",
-      "name": "V-3 | Raqs by Uneq | Unstitched Printed Slub Khaddar 3PC '26 — 14452",
-      "path": "products/raqs-uneq-khd-v3-3p-14452-v-3-raqs-by-uneq-unstitched-printed-slub-khaddar-3pc-26/"
+      "code": "ZOHA-SHN-MARINA-V329-3P-04",
+      "name": "D-04 | Zoha By Shanaya | Unstitched Marina 3PC '26 — 4",
+      "path": "products/zoha-shn-marina-v329-3p-04-d-04-zoha-by-shanaya-unstitched-marina-3pc-26/"
     },
     {
-      "code": "RAQS-UNEQ-KHD-V3-3P-14532",
-      "name": "V-3 | Raqs by Uneq | Unstitched Printed Slub Khaddar 3PC '26 — 14532",
-      "path": "products/raqs-uneq-khd-v3-3p-14532-v-3-raqs-by-uneq-unstitched-printed-slub-khaddar-3pc-26/"
+      "code": "RAQS-UNEQ-KHD-V3-3P-14497",
+      "name": "V-3 | Raqs by Uneq | Unstitched Printed Slub Khaddar 3PC '26 — 14497",
+      "path": "products/raqs-uneq-khd-v3-3p-14497-v-3-raqs-by-uneq-unstitched-printed-slub-khaddar-3pc-26/"
     },
     {
-      "code": "RAQS-UNEQ-KHD-V3-3P-150196",
-      "name": "V-3 | Raqs by Uneq | Unstitched Printed Slub Khaddar 3PC '26 — 150196",
-      "path": "products/raqs-uneq-khd-v3-3p-150196-v-3-raqs-by-uneq-unstitched-printed-slub-khaddar-3pc-26/"
+      "code": "BROQ-EMB-KHD-EHS-D165-1120",
+      "name": "Baroque Emb Khaddar WIth Patches 3PC — D165-1120",
+      "path": "products/broq-emb-khd-ehs-d165-1120-baroque-emb-khaddar-with-patches-3pc/"
     },
     {
-      "code": "CHARCOL-SHN-COTRY-V262-3P-02",
-      "name": "D-02 | Charcoal By Anaya Noor | Unstitched Printed Cortrai linen 3PC '26 — 2",
-      "path": "products/charcol-shn-cotry-v262-3p-02-d-02-charcoal-by-anaya-noor-unstitched-printed-cortrai-linen-3pc-26/"
+      "code": "LAAM-DHNK-3P-EHT-2106",
+      "name": "Laam Emb Dhanak 3PC — 2106",
+      "path": "products/laam-dhnk-3p-eht-2106-laam-emb-dhanak-3pc/"
     },
     {
-      "code": "ANAYA-MIXLOT-V2EMB-JLALCUT-06",
-      "name": "D-06 | Anaya Noor | Unstitched Emb Slub Marina With Embroidered Dupatta 3PC '26 — 6",
-      "path": "products/anaya-mixlot-v2emb-jlalcut-06-d-06-anaya-noor-unstitched-emb-slub-marina-with-embroidered-dupatta-3pc-26/"
+      "code": "AIRA-SHN-KHD-V321-3P-09",
+      "name": "D-09 | Aira By Shanaya | Unstitched Printed Khaddar 3PC '26 — 9",
+      "path": "products/aira-shn-khd-v321-3p-09-d-09-aira-by-shanaya-unstitched-printed-khaddar-3pc-26/"
     },
     {
-      "code": "MEHNAZ-TWKL-CHPT-7074",
-      "name": "D-7074 | Mehnaaz By Tawakkal | Unstitched Luxury Emb Silk 3PC '26 — 7074",
-      "path": "products/mehnaz-twkl-chpt-7074-d-7074-mehnaaz-by-tawakkal-unstitched-luxury-emb-silk-3pc-26/"
+      "code": "RUNG-O-ROOP-ANAYANOOR-W26-AN05",
+      "name": "D-05 | Rung-o-Roop By Anaya Noor | Unstitched Emb Khaddar 3PC '26 — 5",
+      "path": "products/rung-o-roop-anayanoor-w26-an05-d-05-rung-o-roop-by-anaya-noor-unstitched-emb-khaddar-3pc-26/"
     },
     {
-      "code": "BROQ-W26-KHD-BRWN-3P-HA-320",
-      "name": "Baroque Printed & Emb Khaddar 3PC — 320",
-      "path": "products/broq-w26-khd-brwn-3p-ha-320-baroque-printed-and-emb-khaddar-3pc/"
+      "code": "BAREEZE-KHD-V1-2P-JLAL-07",
+      "name": "Bareeze Digital Printed Allover Two Piece Khaddar 2PC — 7",
+      "path": "products/bareeze-khd-v1-2p-jlal-07-bareeze-digital-printed-allover-two-piece-khaddar-2pc/"
     },
     {
-      "code": "CROSS-DHNK-3P-EHT-2103",
-      "name": "Cross Stitch Emb Dhanak 3PC — 2103",
-      "path": "products/cross-dhnk-3p-eht-2103-cross-stitch-emb-dhanak-3pc/"
+      "code": "BAREEZE-KHD-V1-2P-JLAL-09",
+      "name": "Bareeze Digital Printed Allover Two Piece Khaddar 2PC — 9",
+      "path": "products/bareeze-khd-v1-2p-jlal-09-bareeze-digital-printed-allover-two-piece-khaddar-2pc/"
     },
     {
-      "code": "BAREEZE-KHD-V1-2P-JLAL-22",
-      "name": "Bareeze Digital Printed Allover Two Piece Khaddar 2PC — 22",
-      "path": "products/bareeze-khd-v1-2p-jlal-22-bareeze-digital-printed-allover-two-piece-khaddar-2pc/"
+      "code": "URBANE-LWN-V3-3P-LDS-301",
+      "name": "Jade By Firdous Digital Classic Printed Lawn 3PC — 301",
+      "path": "products/urbane-lwn-v3-3p-lds-301-jade-by-firdous-digital-classic-printed-lawn-3pc/"
     },
     {
-      "code": "GULKARI3-SHN-PECH-V3-3P-06",
-      "name": "D-06 | Gulkari | Unstitched Emb Peach Marina 3PC '26 — 6",
-      "path": "products/gulkari3-shn-pech-v3-3p-06-d-06-gulkari-unstitched-emb-peach-marina-3pc-26/"
+      "code": "URBANE-LWN-V3-3P-LDS-302",
+      "name": "Jade By Firdous Digital Classic Printed Lawn 3PC — 302",
+      "path": "products/urbane-lwn-v3-3p-lds-302-jade-by-firdous-digital-classic-printed-lawn-3pc/"
     },
     {
-      "code": "ZARYAB-SHN-KHD-V334-3P-06",
-      "name": "D-06 | Zaryab By Shanaya | Unstitched Printed Slub Khaddar 3PC '26 — 6",
-      "path": "products/zaryab-shn-khd-v334-3p-06-d-06-zaryab-by-shanaya-unstitched-printed-slub-khaddar-3pc-26/"
+      "code": "URBANE-LWN-V3-3P-LDS-306",
+      "name": "Jade By Firdous Digital Classic Printed Lawn 3PC — 306",
+      "path": "products/urbane-lwn-v3-3p-lds-306-jade-by-firdous-digital-classic-printed-lawn-3pc/"
     },
     {
-      "code": "MEERAB-ANAYANOOR-W26-AN-02",
-      "name": "D-02 | Meerab By Anaya Noor | Unstitched Emb Staple Slub Linen 3PC '26 — 2",
-      "path": "products/meerab-anayanoor-w26-an-02-d-02-meerab-by-anaya-noor-unstitched-emb-staple-slub-linen-3pc-26/"
+      "code": "KAANI-WOOL-ANAYANOOR-W26-AN-02",
+      "name": "D-02 | Anaya Noor | Unstitched Kaani Peach Wool 3PC '26 — 2",
+      "path": "products/kaani-wool-anayanoor-w26-an-02-d-02-anaya-noor-unstitched-kaani-peach-wool-3pc-26/"
     },
     {
-      "code": "MBRND-DHNK-3P-BIKRM-D-5211",
-      "name": "Bareeze Plain Hit Codes Dhanak 3PC — 5211",
-      "path": "products/mbrnd-dhnk-3p-bikrm-d-5211-bareeze-plain-hit-codes-dhanak-3pc/"
+      "code": "KAANI-WOOL-ANAYANOOR-W26-AN-04",
+      "name": "D-04 | Anaya Noor | Unstitched Kaani Peach Wool 3PC '26 — 4",
+      "path": "products/kaani-wool-anayanoor-w26-an-04-d-04-anaya-noor-unstitched-kaani-peach-wool-3pc-26/"
     },
     {
-      "code": "DURFISHA-SHN-PECH-V324-3P-04",
-      "name": "D-04| Durefishan By Shanaya | Unstitched Printed Peach 3PC '26 — 4",
-      "path": "products/durfisha-shn-pech-v324-3p-04-d-04-durefishan-by-shanaya-unstitched-printed-peach-3pc-26/"
+      "code": "MARIAB-EMB-KHD-EHS-D166-1124",
+      "name": "M.Prints By Maria B Emb Khaddar WIth Patches 3PC — D166-1124",
+      "path": "products/mariab-emb-khd-ehs-d166-1124-m-prints-by-maria-b-emb-khaddar-with-patches-3pc/"
+    },
+    {
+      "code": "MARIAB-EMB-KHD-EHS-D175-1113",
+      "name": "M.Prints By Maria B Emb Khaddar WIth Patches 3PC — D175-1113",
+      "path": "products/mariab-emb-khd-ehs-d175-1113-m-prints-by-maria-b-emb-khaddar-with-patches-3pc/"
+    },
+    {
+      "code": "MOHGNI-EMB-KHD-EHS-D167-1121",
+      "name": "Mohagni Emb Khaddar WIth Patches 3PC — D167-1121",
+      "path": "products/mohgni-emb-khd-ehs-d167-1121-mohagni-emb-khaddar-with-patches-3pc/"
+    },
+    {
+      "code": "NISHAT-LIN-V5-3P-PRSHY-42404499",
+      "name": "V-05 | Nishat | Unstitched Printed Linen 3PC '26 — 42404499",
+      "path": "products/nishat-lin-v5-3p-prshy-42404499-v-05-nishat-unstitched-printed-linen-3pc-26/"
+    },
+    {
+      "code": "ZAIB-EMB-KHD-EHS-D163-1111",
+      "name": "Zaib Emb Khaddar WIth Patches 3PC — D163-1111",
+      "path": "products/zaib-emb-khd-ehs-d163-1111-zaib-emb-khaddar-with-patches-3pc/"
     }
   ]
 }
