@@ -1,22 +1,22 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-22T06:48:25.525Z",
+  "generatedAt": "2026-12-22T19:23:28.726Z",
   "summary": {
-    "products": 2364,
-    "available": 881,
-    "formal": 1879,
-    "luxury": 485,
-    "priceOnEnquiry": 7,
-    "metaFeedProducts": 2357,
-    "canonicalBrands": 88,
+    "products": 2368,
+    "available": 884,
+    "formal": 1889,
+    "luxury": 479,
+    "priceOnEnquiry": 8,
+    "metaFeedProducts": 2360,
+    "canonicalBrands": 86,
     "aliasCorrections": 16,
     "duplicateCodes": 0,
     "duplicatePaths": 0,
     "duplicateNames": 87,
     "classificationConflicts": 0,
     "unspecifiedPieces": 0,
-    "removedProducts": 4278,
-    "newlyRemovedProducts": 8,
+    "removedProducts": 4293,
+    "newlyRemovedProducts": 21,
     "supplierRefreshUsed": true
   },
   "aliasCorrections": [
@@ -201,10 +201,6 @@
       "count": 2
     },
     {
-      "value": "d-05 | rijja by murashe | unstitched printed khaddar 3pc '26 — 5",
-      "count": 2
-    },
-    {
       "value": "d-06 | rijja by murashe | unstitched printed khaddar 3pc '26 — 6",
       "count": 2
     },
@@ -214,6 +210,10 @@
     },
     {
       "value": "d-11 | rijja by murashe | unstitched printed khaddar 3pc '26 — 11",
+      "count": 2
+    },
+    {
+      "value": "rijja by murashe digital printed khaddar 3pc — 2",
       "count": 2
     },
     {
@@ -349,6 +349,10 @@
       "count": 2
     },
     {
+      "value": "d-05 | rijja by murashe | unstitched printed khaddar 3pc '26 — 5",
+      "count": 2
+    },
+    {
       "value": "d-07 | rijja by murashe | unstitched printed khaddar 3pc '26 — 7",
       "count": 2
     },
@@ -362,10 +366,6 @@
     },
     {
       "value": "rijja by murashe digital printed khaddar 3pc — 1",
-      "count": 2
-    },
-    {
-      "value": "rijja by murashe digital printed khaddar 3pc — 2",
       "count": 2
     },
     {
@@ -456,44 +456,109 @@
   "classificationConflicts": [],
   "newlyRemovedProducts": [
     {
-      "code": "ZESH-V1PRNKHDSHWL-3P-LDS-06",
-      "name": "D-06 - Khaddar Unstitched 3PC Printed Essentials '26 - Zesh — 6",
-      "path": "products/zesh-v1prnkhdshwl-3p-lds-06-d-06-khaddar-unstitched-3pc-printed-essentials-26-zesh/"
+      "code": "FASANA-SHN-DHN-TEAL-3P-01",
+      "name": "Fasana By Shanaya Emb Dhanak 3PC '26 — 1",
+      "path": "products/fasana-shn-dhn-teal-3p-01-fasana-by-shanaya-emb-dhanak-3pc-26/"
     },
     {
-      "code": "AN-JAQVLVT-PECH-V2-3P-AA-02",
-      "name": "D-02 | Anaya Noor | Unstitched Peach Velvet Jacquard 3PC '26 — 2",
-      "path": "products/an-jaqvlvt-pech-v2-3p-aa-02-d-02-anaya-noor-unstitched-peach-velvet-jacquard-3pc-26/"
+      "code": "SAPHIRE-JAQVISC-V3-3P-AC-01",
+      "name": "Sapphire Jacquard Viscose 3PC — 1",
+      "path": "products/saphire-jaqvisc-v3-3p-ac-01-sapphire-jacquard-viscose-3pc/"
     },
     {
-      "code": "AN-JAQVLVT-PECH-V2-3P-AA-03",
-      "name": "D-03 | Anaya Noor | Unstitched Peach Velvet Jacquard 3PC '26 — 3",
-      "path": "products/an-jaqvlvt-pech-v2-3p-aa-03-d-03-anaya-noor-unstitched-peach-velvet-jacquard-3pc-26/"
+      "code": "ZESH-PRN-KHD-V2-3P-LDS-11",
+      "name": "V-02 | Zesh | Unstitched Printed Khaddar 3PC '26 — 11",
+      "path": "products/zesh-prn-khd-v2-3p-lds-11-v-02-zesh-unstitched-printed-khaddar-3pc-26/"
     },
     {
-      "code": "AN-JAQVLVT-PECH-V2-3P-AA-06",
-      "name": "D-06 | Anaya Noor | Unstitched Peach Velvet Jacquard 3PC '26 — 6",
-      "path": "products/an-jaqvlvt-pech-v2-3p-aa-06-d-06-anaya-noor-unstitched-peach-velvet-jacquard-3pc-26/"
+      "code": "ZESH-PRN-KHD-V2-3P-LDS-02",
+      "name": "V-02 | Zesh | Unstitched Printed Khaddar 3PC '26 — 2",
+      "path": "products/zesh-prn-khd-v2-3p-lds-02-v-02-zesh-unstitched-printed-khaddar-3pc-26/"
     },
     {
-      "code": "AN-CHINAPATTI-V10-3P-JLAL-02",
-      "name": "V-10 | Anaya Noor | Unstitched Premium China Patti 3PC '26 — 2",
-      "path": "products/an-chinapatti-v10-3p-jlal-02-v-10-anaya-noor-unstitched-premium-china-patti-3pc-26/"
+      "code": "SYRA-TWKL-VLVT-3P-6751",
+      "name": "Syra By Tawakkal Luxury Fancy Boti Embroidered Velvet 3PC — 6751",
+      "path": "products/syra-twkl-vlvt-3p-6751-syra-by-tawakkal-luxury-fancy-boti-embroidered-velvet-3pc/"
     },
     {
-      "code": "KAANI-WOOL-ANAYANOOR-W26-AN-04",
-      "name": "D-04 | Anaya Noor | Unstitched Kaani Peach Wool 3PC '26 — 4",
-      "path": "products/kaani-wool-anayanoor-w26-an-04-d-04-anaya-noor-unstitched-kaani-peach-wool-3pc-26/"
+      "code": "ROOP-DL-SILK-PURP-FB-431",
+      "name": "China Patti Silk - Roop - Fatima Bano — FB-431",
+      "path": "products/roop-dl-silk-purp-fb-431-china-patti-silk-roop-fatima-bano/"
     },
     {
-      "code": "BATIK-DHNK-3P-EHT-2128",
-      "name": "Batik Emb Dhanak 3PC — 2128",
-      "path": "products/batik-dhnk-3p-eht-2128-batik-emb-dhanak-3pc/"
+      "code": "ZAINAB-ANAYANOOR-W26-3P-06",
+      "name": "D-06 | Unstitched Emb Dhanak 3PC '26 | Zainab By Anaya Noor — 6",
+      "path": "products/zainab-anayanoor-w26-3p-06-d-06-unstitched-emb-dhanak-3pc-26-zainab-by-anaya-noor/"
     },
     {
-      "code": "CHRZMA-DHNK-3P-EHT-2134",
-      "name": "Charizma Emb Hit Codes Dhanak 3PC — 2134",
-      "path": "products/chrzma-dhnk-3p-eht-2134-charizma-emb-hit-codes-dhanak-3pc/"
+      "code": "REET-ANAYANOOR-W26-AN-01",
+      "name": "D-01 | Reet By Anaya Noor | Unstitched Emb Staple 3PC '26 — 1",
+      "path": "products/reet-anayanoor-w26-an-01-d-01-reet-by-anaya-noor-unstitched-emb-staple-3pc-26/"
+    },
+    {
+      "code": "CHRZMA-DHNK-3P-EHT-2100",
+      "name": "Charizma Emb Dhanak 3PC — D-2100",
+      "path": "products/chrzma-dhnk-3p-eht-2100-charizma-emb-dhanak-3pc/"
+    },
+    {
+      "code": "AN-CHINAPATTI-V7-3P-JLAL-03",
+      "name": "V-07 | Anaya Noor | Unstitched Premium China Patti 3PC '26 — 3",
+      "path": "products/an-chinapatti-v7-3p-jlal-03-v-07-anaya-noor-unstitched-premium-china-patti-3pc-26/"
+    },
+    {
+      "code": "BATIK-NRJ-WOOL-BLUE-02",
+      "name": "Batik By Noor Jahan Luxury Winter'26 — 2",
+      "path": "products/batik-nrj-wool-blue-02-batik-by-noor-jahan-luxury-winter-26/"
+    },
+    {
+      "code": "BATIK-NRJ-WOOL-MONG-04",
+      "name": "Batik By Noor Jahan Luxury Winter'26 — 4",
+      "path": "products/batik-nrj-wool-mong-04-batik-by-noor-jahan-luxury-winter-26/"
+    },
+    {
+      "code": "MONAL-NRJ-LC-VLVT-3P-02",
+      "name": "Monal By Noor Jahan Luxury Winter'26 — 2",
+      "path": "products/monal-nrj-lc-vlvt-3p-02-monal-by-noor-jahan-luxury-winter-26/"
+    },
+    {
+      "code": "MBRND-DHNK-3P-BIKRM-D-5228",
+      "name": "Jugnu Hit Codes Dhanak 3PC — 5228",
+      "path": "products/mbrnd-dhnk-3p-bikrm-d-5228-jugnu-hit-codes-dhanak-3pc/"
+    },
+    {
+      "code": "CHRZMA-DHNK-3P-EHT-2105",
+      "name": "Charizma Emb Hit Codes Dhanak 3PC — 2105",
+      "path": "products/chrzma-dhnk-3p-eht-2105-charizma-emb-hit-codes-dhanak-3pc/"
+    },
+    {
+      "code": "IZEL-DHNK-3P-EHT-2130",
+      "name": "Izel Emb Hit Codes Dhanak 3PC — 2130",
+      "path": "products/izel-dhnk-3p-eht-2130-izel-emb-hit-codes-dhanak-3pc/"
+    },
+    {
+      "code": "IZEL-DHNK-3P-EHT-2133",
+      "name": "Izel Emb Hit Codes Dhanak 3PC — 2133",
+      "path": "products/izel-dhnk-3p-eht-2133-izel-emb-hit-codes-dhanak-3pc/"
+    },
+    {
+      "code": "LAAM-DHNK-3P-EHT-2087",
+      "name": "Laam Emb Dhanak 3PC — 2087",
+      "path": "products/laam-dhnk-3p-eht-2087-laam-emb-dhanak-3pc/"
+    },
+    {
+      "code": "MOMIN-DHNK-3P-EHT-2126",
+      "name": "Momin Emb Hit Codes Dhanak 3PC — 2126",
+      "path": "products/momin-dhnk-3p-eht-2126-momin-emb-hit-codes-dhanak-3pc/"
+    },
+    {
+      "code": "RR-DHNK-3P-EHT-2113",
+      "name": "Rang Rasiya Emb Dhanak 3PC — 2113",
+      "path": "products/rr-dhnk-3p-eht-2113-rang-rasiya-emb-dhanak-3pc/"
+    },
+    {
+      "code": "SAPHIRE-DHNK-3P-EHT-2116",
+      "name": "Sapphire Emb Dhanak 3PC — 2116",
+      "path": "products/saphire-dhnk-3p-eht-2116-sapphire-emb-dhanak-3pc/"
     }
   ]
 }
