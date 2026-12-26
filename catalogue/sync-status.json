@@ -1,27 +1,27 @@
 {
   "ok": true,
-  "startedAt": "2026-12-26T05:59:13.767Z",
-  "completedAt": "2026-12-26T06:00:28.344Z",
+  "startedAt": "2026-12-26T17:41:57.311Z",
+  "completedAt": "2026-12-26T17:43:18.582Z",
   "discovery": {
     "mode": "dynamic-shopify-storefront",
-    "sourceProducts": 2776,
+    "sourceProducts": 2779,
     "sourceCollections": 172,
-    "includedSourceProducts": 2315,
-    "excludedSourceProducts": 460,
-    "ambiguousSourceProducts": 1,
+    "includedSourceProducts": 2320,
+    "excludedSourceProducts": 459,
+    "ambiguousSourceProducts": 0,
     "taxonomyFingerprint": "d439e6a2fcd5f38b4a65e4f075c01d2c64b7f56016179a52b4ce3b2f415fe7e9",
     "relationMapping": {
-      "relationMappedProducts": 442,
-      "relationUnmappedProducts": 1900,
-      "relationGroups": 38,
-      "relationGroupsWith3PlusProducts": 38,
+      "relationMappedProducts": 422,
+      "relationUnmappedProducts": 1925,
+      "relationGroups": 39,
+      "relationGroupsWith3PlusProducts": 39,
       "ambiguousRelationProducts": 0
     }
   },
-  "products": 2342,
-  "available": 701,
-  "formal": 1873,
-  "luxury": 469,
-  "priceOnEnquiry": 10,
-  "metaFeedProducts": 2332
+  "products": 2347,
+  "available": 672,
+  "formal": 1888,
+  "luxury": 459,
+  "priceOnEnquiry": 8,
+  "metaFeedProducts": 2339
 }
