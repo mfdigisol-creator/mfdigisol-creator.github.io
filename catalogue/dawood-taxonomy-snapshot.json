@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T17:43:18.577Z",
+  "generatedAt": "2026-12-27T05:52:49.107Z",
   "source": "https://dawooddesigners.com",
-  "sourceProducts": 2779,
+  "sourceProducts": 2751,
   "sourceCollections": 172,
   "activeSourceCollections": 154,
-  "reportedCollectionMemberships": 10967,
-  "fetchedCollectionMemberships": 8776,
-  "collectionProductCoverage": 0.8002188383331814,
+  "reportedCollectionMemberships": 10345,
+  "fetchedCollectionMemberships": 8160,
+  "collectionProductCoverage": 0.7887868535524408,
   "collectionAnomalies": [
     {
       "id": "705821639027",
@@ -32,13 +32,13 @@
     }
   ],
   "duplicateSourceCodes": [],
-  "includedSourceProducts": 2320,
-  "excludedSourceProducts": 459,
+  "includedSourceProducts": 2295,
+  "excludedSourceProducts": 456,
   "ambiguousSourceProducts": 0,
-  "candidateProducts": 2347,
+  "candidateProducts": 2322,
   "taxonomyFingerprint": "d439e6a2fcd5f38b4a65e4f075c01d2c64b7f56016179a52b4ce3b2f415fe7e9",
   "schemaHealth": {
-    "valid": 2779,
+    "valid": 2751,
     "invalid": 0,
     "validShare": 1
   },
@@ -137,16 +137,16 @@
     "zaib"
   ],
   "relationMapping": {
-    "relationMappedProducts": 422,
-    "relationUnmappedProducts": 1925,
-    "relationGroups": 39,
-    "relationGroupsWith3PlusProducts": 39,
+    "relationMappedProducts": 399,
+    "relationUnmappedProducts": 1923,
+    "relationGroups": 38,
+    "relationGroupsWith3PlusProducts": 38,
     "ambiguousRelationProducts": 0,
     "genericCollectionsRejected": 19,
-    "multiBrandCollectionsRejected": 55,
+    "multiBrandCollectionsRejected": 54,
     "anomalyCollectionsRejected": 0,
-    "undersizedCollectionsRejected": 15,
-    "safeCandidateCollections": 39,
+    "undersizedCollectionsRejected": 17,
+    "safeCandidateCollections": 38,
     "groups": [
       {
         "relationKey": "dawood_collection:693591441779",
@@ -192,8 +192,8 @@
         "collectionTitle": "BRAND-BAREEZE",
         "collectionHandle": "bareeze-digital-classic-printed-lawn-3pc",
         "brand": "Bareeze",
-        "products": 25,
-        "available": 25,
+        "products": 17,
+        "available": 17,
         "productCodes": [
           "BAREZE-CHIF-V1-2P-DD-01",
           "BAREZE-CHIF-V1-2P-DD-02",
@@ -205,19 +205,11 @@
           "BAREZE-DHNK-3P-EHT-2041",
           "BAREZE-DHNK-3P-V2-EHT-1511",
           "BAREZE-VLVT-3P-V1-MEGN-DD-05",
-          "BRZE-EMB-KRNDI-V16-3P-DLWR-04",
-          "BRZE-EMB-KRNDI-V18-3P-DLWR-02",
-          "BRZE-EMB-KRNDI-V20-3P-DLWR-01",
           "BRZE-EMB-KRNDI-V20-3P-DLWR-06",
-          "BRZE-EMB-KRNDI-V23-3P-DLWR-03",
-          "BRZE-EMB-KRNDI-V25-3P-DLWR-04",
-          "BRZE-EMB-KRNDI-V25-3P-DLWR-06",
           "BRZE-EMB-KRNDI-V27-3P-DLWR-03",
           "BRZE-EMB-KRNDI-V27-3P-DLWR-06",
           "BRZE-EMB-KRNDI-V28-3P-DLWR-06",
-          "BRZE-EMB-KRNDI-V30-3P-DLWR-05",
           "BRZE-EMB-KRNDI-V30-3P-DLWR-06",
-          "BRZE-EMB-KRNDI-V31-3P-DLWR-01",
           "CHINYERE-KHD-YELLOW-3PC-13",
           "MBRND-DHNK-3P-BIKRM-D-5160"
         ]
@@ -497,11 +489,10 @@
         "collectionTitle": "Rung-o-Roop By Anaya Noor Heavy Emb Khaddar With Printed Jacquard Shawls 3PC",
         "collectionHandle": "rung-o-roop-by-anaya-noor-heavy-emb-khaddar-with-printed-jacquard-shawls-3pc",
         "brand": "Anaya Noor",
-        "products": 4,
-        "available": 4,
+        "products": 3,
+        "available": 3,
         "productCodes": [
           "RUNG-O-ROOP-ANAYANOOR-W26-AN01",
-          "RUNG-O-ROOP-ANAYANOOR-W26-AN08",
           "RUNG-O-ROOP-ANAYANOOR-W26-AN09",
           "RUNG-O-ROOP-ANAYANOOR-W26-AN10"
         ]
@@ -512,10 +503,9 @@
         "collectionTitle": "BRAND-NISHAT",
         "collectionHandle": "brand-nishat",
         "brand": "Nishat",
-        "products": 11,
-        "available": 11,
+        "products": 10,
+        "available": 10,
         "productCodes": [
-          "NISHAT-LIN-V4-3P-PRSHY-42503132",
           "NISHAT-LIN-V4-3P-PRSHY-42503151",
           "NISHAT-PRNT3-6490-1562",
           "NISHAT-PRNT3-6490-1564",
@@ -534,12 +524,10 @@
         "collectionTitle": "BRAND-BIN SAEED",
         "collectionHandle": "brand-bin-saeed",
         "brand": "Bin Saeed",
-        "products": 6,
-        "available": 6,
+        "products": 4,
+        "available": 4,
         "productCodes": [
-          "BINSAEED-KHD-V1-3P-HM-02",
           "BINSAEED-KHD-V1-3P-HM-04",
-          "BINSAEED-KHD-V1-3P-HM-06",
           "BINSAEED-KHD-V4-3P-HM-03",
           "BINSAEED-KHD-V4-3P-HM-04",
           "BINSAEED-KHD-V4-3P-HM-05"
@@ -578,10 +566,9 @@
         "collectionTitle": "BRAND-CHARIZMA",
         "collectionHandle": "brand-charizma",
         "brand": "Charizma",
-        "products": 7,
-        "available": 7,
+        "products": 6,
+        "available": 6,
         "productCodes": [
-          "CHRZMA-KHD-2P-DD-04",
           "EMBROIDERED-LINEN-3P-AO1",
           "SLUB-KHADDAR-EMBROIDERED-A14",
           "SLUB-KHADDAR-EMBROIDERED-A16",
@@ -627,30 +614,14 @@
         ]
       },
       {
-        "relationKey": "dawood_collection:712037826931",
-        "collectionId": "712037826931",
-        "collectionTitle": "BRAND-BAROQUE",
-        "collectionHandle": "brand-baroque",
-        "brand": "Baroque",
-        "products": 4,
-        "available": 4,
-        "productCodes": [
-          "BAROQUE-CK-LIN-3PC-03",
-          "BAROQUE-DHNK-3P-EHT-2118",
-          "SLUB-KHADDAR-EMBROIDERED-A23",
-          "SLUB-KHADDAR-EMBROIDERED-A28"
-        ]
-      },
-      {
         "relationKey": "dawood_collection:712038515059",
         "collectionId": "712038515059",
         "collectionTitle": "BRAND-SAPPHIRE",
         "collectionHandle": "brand-sapphire",
         "brand": "Sapphire",
-        "products": 12,
-        "available": 12,
+        "products": 10,
+        "available": 10,
         "productCodes": [
-          "SAPHIR-W26-KHD-BEIGE-3P-HA-12",
           "SAPHIRE-JAQKRND-V1-3P-AC-01",
           "SAPHIRE-JAQKRND-V1-3P-AC-03",
           "SAPHIRE-JAQKRND-V1-3P-AC-04",
@@ -658,7 +629,6 @@
           "SAPHIRE-JAQKRND-V1-3P-AC-06",
           "SAPHIRE-JAQVISC-V2-3P-AC-04",
           "SAPPHR-FWKHD-3P-ABR-2104W",
-          "SAPPHR-FWKHD-3P-ABR-21085",
           "SAPPHR-FWKHD-3P-ABR-21090",
           "SAPPHR-FWKHD-3P-ABR-21091",
           "SAPPHR-FWKHD-3P-ABR-21095"
@@ -670,26 +640,22 @@
         "collectionTitle": "BRANDS-SHANAYA",
         "collectionHandle": "brands-shanaya",
         "brand": "Shanaya",
-        "products": 17,
-        "available": 17,
+        "products": 13,
+        "available": 13,
         "productCodes": [
           "AIRA-SHN-KHD-V321-3P-04",
           "AIRA-SHN-KHD-V321-3P-07",
           "ALISHBA-SHN-KHD-V331-3P-05",
-          "ANAYA-SHN-LIN-V315-3P-02",
           "ANAYA-SHN-LIN-V315-3P-04",
-          "ANSA-SHN-KHD-V325-3P-05",
           "ASHNOR-SHN-CKKHD-V294-3P-04",
           "BAREEN-SHN-PEACH-V342-3P-07",
           "FASANA-SHN-DHN-MUST-3P-02",
           "GULKARI-SHN-KHD-V297-3P-09",
-          "GULKARI3-SHN-PECH-V3-3P-07",
           "GULKARI3-SHN-PECH-V3-3P-10",
           "MANAT-SHN-VISC-V291-3P-08",
           "NAINA-SHN-LWN-V212-2P-04",
           "SAMAVIA-SHN-COTKHD-V328-3P-03",
-          "SAMAVIA-SHN-COTKHD-V328-3P-05",
-          "ZARYAB-SHN-KHD-V334-3P-06"
+          "SAMAVIA-SHN-COTKHD-V328-3P-05"
         ]
       },
       {
@@ -960,7 +926,7 @@
         "collectionHandle": "istanbul-by-rang-rasiya-luxury-slub-linen26",
         "brand": "Rang Rasiya",
         "products": 14,
-        "available": 14,
+        "available": 13,
         "productCodes": [
           "ISTMBL-RR-LIN-AMBER-13",
           "ISTMBL-RR-LIN-BLOOM-7",
@@ -1006,9 +972,9 @@
       "id": "708722753907",
       "title": "12.12 Biggest Sale of the Year",
       "handle": "12-12-biggest-sale-of-the-year",
-      "productsCount": 92,
-      "fetchedProducts": 88,
-      "updatedAt": "2026-12-26T22:32:43+05:00"
+      "productsCount": 68,
+      "fetchedProducts": 65,
+      "updatedAt": "2026-12-27T10:06:56+05:00"
     },
     {
       "id": "695098573171",
@@ -1038,9 +1004,9 @@
       "id": "709057446259",
       "title": "All Products",
       "handle": "all-products",
-      "productsCount": 907,
-      "fetchedProducts": 897,
-      "updatedAt": "2026-12-26T22:41:36+05:00"
+      "productsCount": 826,
+      "fetchedProducts": 816,
+      "updatedAt": "2026-12-27T10:41:15+05:00"
     },
     {
       "id": "701973365107",
@@ -1150,9 +1116,9 @@
       "id": "710359515507",
       "title": "Blessed Friday Sale",
       "handle": "blessed-friday-sale",
-      "productsCount": 40,
-      "fetchedProducts": 38,
-      "updatedAt": "2026-12-26T22:00:48+05:00"
+      "productsCount": 31,
+      "fetchedProducts": 29,
+      "updatedAt": "2026-12-27T10:13:33+05:00"
     },
     {
       "id": "705821639027",
@@ -1166,25 +1132,25 @@
       "id": "646040453491",
       "title": "BRAND-ANAYA NOOR",
       "handle": "anaya-noor",
-      "productsCount": 96,
-      "fetchedProducts": 96,
-      "updatedAt": "2026-12-26T22:00:30+05:00"
+      "productsCount": 82,
+      "fetchedProducts": 82,
+      "updatedAt": "2026-12-27T10:41:14+05:00"
     },
     {
       "id": "694334980467",
       "title": "BRAND-BAREEZE",
       "handle": "bareeze-digital-classic-printed-lawn-3pc",
-      "productsCount": 48,
-      "fetchedProducts": 48,
-      "updatedAt": "2026-12-26T22:41:36+05:00"
+      "productsCount": 40,
+      "fetchedProducts": 40,
+      "updatedAt": "2026-12-27T10:04:39+05:00"
     },
     {
       "id": "712037826931",
       "title": "BRAND-BAROQUE",
       "handle": "brand-baroque",
-      "productsCount": 4,
-      "fetchedProducts": 4,
-      "updatedAt": "2026-12-26T22:35:53+05:00"
+      "productsCount": 2,
+      "fetchedProducts": 2,
+      "updatedAt": "2026-12-27T07:44:22+05:00"
     },
     {
       "id": "712036450675",
@@ -1198,17 +1164,17 @@
       "id": "712036286835",
       "title": "BRAND-BIN SAEED",
       "handle": "brand-bin-saeed",
-      "productsCount": 29,
-      "fetchedProducts": 26,
-      "updatedAt": "2026-12-26T19:29:20+05:00"
+      "productsCount": 27,
+      "fetchedProducts": 24,
+      "updatedAt": "2026-12-27T03:22:50+05:00"
     },
     {
       "id": "712036712819",
       "title": "BRAND-CHARIZMA",
       "handle": "brand-charizma",
-      "productsCount": 8,
-      "fetchedProducts": 8,
-      "updatedAt": "2026-12-26T22:02:48+05:00"
+      "productsCount": 7,
+      "fetchedProducts": 7,
+      "updatedAt": "2026-12-26T23:18:03+05:00"
     },
     {
       "id": "712037532019",
@@ -1222,9 +1188,9 @@
       "id": "712036221299",
       "title": "BRAND-NISHAT",
       "handle": "brand-nishat",
-      "productsCount": 11,
-      "fetchedProducts": 11,
-      "updatedAt": "2026-12-26T21:56:59+05:00"
+      "productsCount": 10,
+      "fetchedProducts": 10,
+      "updatedAt": "2026-12-27T09:21:13+05:00"
     },
     {
       "id": "712038646131",
@@ -1238,9 +1204,9 @@
       "id": "712038515059",
       "title": "BRAND-SAPPHIRE",
       "handle": "brand-sapphire",
-      "productsCount": 18,
-      "fetchedProducts": 18,
-      "updatedAt": "2026-12-26T21:29:43+05:00"
+      "productsCount": 16,
+      "fetchedProducts": 16,
+      "updatedAt": "2026-12-27T01:13:32+05:00"
     },
     {
       "id": "712037761395",
@@ -1254,9 +1220,9 @@
       "id": "712038973811",
       "title": "BRANDS-SHANAYA",
       "handle": "brands-shanaya",
-      "productsCount": 17,
-      "fetchedProducts": 17,
-      "updatedAt": "2026-12-26T22:21:34+05:00"
+      "productsCount": 13,
+      "fetchedProducts": 13,
+      "updatedAt": "2026-12-27T10:13:33+05:00"
     },
     {
       "id": "712047198579",
@@ -1286,17 +1252,17 @@
       "id": "649571893619",
       "title": "Dawood Men’s Wear",
       "handle": "dawood-men-s-wear",
-      "productsCount": 43,
-      "fetchedProducts": 35,
-      "updatedAt": "2026-12-26T22:41:36+05:00"
+      "productsCount": 41,
+      "fetchedProducts": 33,
+      "updatedAt": "2026-12-27T07:44:48+05:00"
     },
     {
       "id": "701140107635",
       "title": "DD-SHANAYA",
       "handle": "dd-shanya",
-      "productsCount": 12,
-      "fetchedProducts": 10,
-      "updatedAt": "2026-12-26T22:21:34+05:00"
+      "productsCount": 9,
+      "fetchedProducts": 7,
+      "updatedAt": "2026-12-27T10:13:33+05:00"
     },
     {
       "id": "712047067507",
@@ -1446,9 +1412,9 @@
       "id": "705089241459",
       "title": "Jacquard Winter Collection",
       "handle": "cross-stitch-premium-jacquard-viscose-3pc",
-      "productsCount": 4,
-      "fetchedProducts": 4,
-      "updatedAt": "2026-12-26T21:55:12+05:00"
+      "productsCount": 3,
+      "fetchedProducts": 3,
+      "updatedAt": "2026-12-26T23:08:38+05:00"
     },
     {
       "id": "701974151539",
@@ -1542,9 +1508,9 @@
       "id": "708862378355",
       "title": "Limelight – The Cozy Edit Woolen Staller",
       "handle": "charizma-velvet-jacaquard-shawls",
-      "productsCount": 7,
-      "fetchedProducts": 7,
-      "updatedAt": "2026-12-26T21:23:33+05:00"
+      "productsCount": 6,
+      "fetchedProducts": 6,
+      "updatedAt": "2026-12-27T10:27:10+05:00"
     },
     {
       "id": "701123985779",
@@ -1552,7 +1518,7 @@
       "handle": "dressline",
       "productsCount": 43,
       "fetchedProducts": 40,
-      "updatedAt": "2026-12-26T17:13:25+05:00"
+      "updatedAt": "2026-12-27T04:49:18+05:00"
     },
     {
       "id": "707077898611",
@@ -1662,17 +1628,17 @@
       "id": "701123953011",
       "title": "Luxury Tawakkal",
       "handle": "tawakkal",
-      "productsCount": 23,
-      "fetchedProducts": 17,
-      "updatedAt": "2026-12-26T18:40:54+05:00"
+      "productsCount": 21,
+      "fetchedProducts": 15,
+      "updatedAt": "2026-12-27T05:31:41+05:00"
     },
     {
       "id": "705510736243",
       "title": "LUXURY TAWAKKAL",
       "handle": "luxury-tawakakl",
-      "productsCount": 23,
-      "fetchedProducts": 17,
-      "updatedAt": "2026-12-26T18:40:54+05:00"
+      "productsCount": 21,
+      "fetchedProducts": 15,
+      "updatedAt": "2026-12-27T05:31:41+05:00"
     },
     {
       "id": "703431147891",
@@ -1686,9 +1652,9 @@
       "id": "705004306803",
       "title": "Luxury Unstitched Lawn26",
       "handle": "luxury-unstitched-lawn26",
-      "productsCount": 101,
-      "fetchedProducts": 92,
-      "updatedAt": "2026-12-26T22:14:54+05:00"
+      "productsCount": 100,
+      "fetchedProducts": 91,
+      "updatedAt": "2026-12-27T07:13:54+05:00"
     },
     {
       "id": "705073283443",
@@ -1758,17 +1724,17 @@
       "id": "701103669619",
       "title": "Men's Wear Wash & Wear Unstitched Daily Wear",
       "handle": "mens-wear-wash-wear",
-      "productsCount": 33,
-      "fetchedProducts": 19,
-      "updatedAt": "2026-12-26T22:35:27+05:00"
+      "productsCount": 31,
+      "fetchedProducts": 17,
+      "updatedAt": "2026-12-27T07:44:48+05:00"
     },
     {
       "id": "712051917171",
       "title": "Mens New Arrivals",
       "handle": "mens-new-arrivals",
-      "productsCount": 19,
-      "fetchedProducts": 19,
-      "updatedAt": "2026-12-26T22:35:27+05:00"
+      "productsCount": 17,
+      "fetchedProducts": 17,
+      "updatedAt": "2026-12-27T07:44:48+05:00"
     },
     {
       "id": "702023860595",
@@ -1790,9 +1756,9 @@
       "id": "648611561843",
       "title": "NEW ARRIVALS",
       "handle": "new-arrivals",
-      "productsCount": 907,
-      "fetchedProducts": 897,
-      "updatedAt": "2026-12-26T22:41:36+05:00"
+      "productsCount": 826,
+      "fetchedProducts": 816,
+      "updatedAt": "2026-12-27T10:41:14+05:00"
     },
     {
       "id": "701973987699",
@@ -1830,17 +1796,17 @@
       "id": "643109880179",
       "title": "PRINTED",
       "handle": "printed",
-      "productsCount": 380,
-      "fetchedProducts": 239,
-      "updatedAt": "2026-12-26T22:35:18+05:00"
+      "productsCount": 345,
+      "fetchedProducts": 205,
+      "updatedAt": "2026-12-27T10:15:18+05:00"
     },
     {
       "id": "701975331187",
       "title": "Rang Rasiya",
       "handle": "rang-rasiya",
-      "productsCount": 32,
-      "fetchedProducts": 26,
-      "updatedAt": "2026-12-26T17:54:32+05:00"
+      "productsCount": 31,
+      "fetchedProducts": 25,
+      "updatedAt": "2026-12-27T07:13:54+05:00"
     },
     {
       "id": "703512740211",
@@ -1934,9 +1900,9 @@
       "id": "711449608563",
       "title": "Rung-o-Roop By Anaya Noor Heavy Emb Khaddar With Printed Jacquard Shawls 3PC",
       "handle": "rung-o-roop-by-anaya-noor-heavy-emb-khaddar-with-printed-jacquard-shawls-3pc",
-      "productsCount": 4,
-      "fetchedProducts": 4,
-      "updatedAt": "2026-12-26T21:28:10+05:00"
+      "productsCount": 3,
+      "fetchedProducts": 3,
+      "updatedAt": "2026-12-27T02:21:27+05:00"
     },
     {
       "id": "710080266611",
@@ -2022,9 +1988,9 @@
       "id": "704735740275",
       "title": "Summer 2026 Untitched Daily Wear",
       "handle": "summer-2026-untitched-daily-wear",
-      "productsCount": 230,
-      "fetchedProducts": 50,
-      "updatedAt": "2026-12-26T22:36:01+05:00"
+      "productsCount": 221,
+      "fetchedProducts": 41,
+      "updatedAt": "2026-12-27T09:20:40+05:00"
     },
     {
       "id": "693258322291",
@@ -2054,9 +2020,9 @@
       "id": "694135226739",
       "title": "Summer Unstitched Daily Wear Hitcodes 3 PC",
       "handle": "summer-trending-plain-embroidered-hit-codes",
-      "productsCount": 13,
-      "fetchedProducts": 6,
-      "updatedAt": "2026-12-26T22:36:01+05:00"
+      "productsCount": 12,
+      "fetchedProducts": 5,
+      "updatedAt": "2026-12-27T07:54:54+05:00"
     },
     {
       "id": "701075423603",
@@ -2070,17 +2036,17 @@
       "id": "701074997619",
       "title": "Summer Unstitched Daily Wear Printed 3pc",
       "handle": "unstitched-daily-wear-printed-3pc",
-      "productsCount": 112,
-      "fetchedProducts": 17,
-      "updatedAt": "2026-12-26T22:26:55+05:00"
+      "productsCount": 104,
+      "fetchedProducts": 9,
+      "updatedAt": "2026-12-27T09:20:39+05:00"
     },
     {
       "id": "712256061811",
       "title": "The Embroidery Edits – 12.12 Sale",
       "handle": "the-embroidery-edits-12-12-sale",
-      "productsCount": 53,
-      "fetchedProducts": 50,
-      "updatedAt": "2026-12-26T22:29:56+05:00"
+      "productsCount": 42,
+      "fetchedProducts": 39,
+      "updatedAt": "2026-12-27T07:44:22+05:00"
     },
     {
       "id": "712047362419",
@@ -2102,41 +2068,41 @@
       "id": "712256029043",
       "title": "The Print Edits – 12.12 Sale",
       "handle": "the-print-edits-12-12-sale",
-      "productsCount": 8,
-      "fetchedProducts": 8,
-      "updatedAt": "2026-12-26T22:29:49+05:00"
+      "productsCount": 2,
+      "fetchedProducts": 2,
+      "updatedAt": "2026-12-27T08:28:52+05:00"
     },
     {
       "id": "643109814643",
       "title": "Three Piece Embroidered Summer Collection",
       "handle": "embroidered",
-      "productsCount": 350,
-      "fetchedProducts": 297,
-      "updatedAt": "2026-12-26T22:37:09+05:00"
+      "productsCount": 309,
+      "fetchedProducts": 256,
+      "updatedAt": "2026-12-27T10:04:39+05:00"
     },
     {
       "id": "642743009651",
       "title": "Three Piece Printed Summer Collection",
       "handle": "three-piece-winter-collection",
-      "productsCount": 301,
-      "fetchedProducts": 199,
-      "updatedAt": "2026-12-26T22:32:43+05:00"
+      "productsCount": 268,
+      "fetchedProducts": 167,
+      "updatedAt": "2026-12-27T10:15:18+05:00"
     },
     {
       "id": "701023584627",
       "title": "Two Piece Embroidered Summer Collection",
       "handle": "two-piece-embroidered-summer-collection",
-      "productsCount": 97,
-      "fetchedProducts": 54,
-      "updatedAt": "2026-12-26T21:10:54+05:00"
+      "productsCount": 96,
+      "fetchedProducts": 53,
+      "updatedAt": "2026-12-26T23:18:03+05:00"
     },
     {
       "id": "701023486323",
       "title": "Two Piece Printed Summer Collection",
       "handle": "two-piece-summer-collection",
-      "productsCount": 73,
-      "fetchedProducts": 35,
-      "updatedAt": "2026-12-26T22:35:18+05:00"
+      "productsCount": 71,
+      "fetchedProducts": 33,
+      "updatedAt": "2026-12-27T10:12:25+05:00"
     },
     {
       "id": "712566669683",
@@ -2166,17 +2132,17 @@
       "id": "712564572531",
       "title": "Unstitched Daily Wear Summer Printed 3PC",
       "handle": "unstitched-daily-wear-summer-printed-3pc",
-      "productsCount": 17,
-      "fetchedProducts": 17,
-      "updatedAt": "2026-12-26T22:27:30+05:00"
+      "productsCount": 9,
+      "fetchedProducts": 9,
+      "updatedAt": "2026-12-27T09:20:40+05:00"
     },
     {
       "id": "703940166003",
       "title": "Unstitched Daily Wear Winter Embroidered 3PC",
       "handle": "unstitched-daily-wear-winter-embroidered-3pc",
-      "productsCount": 40,
-      "fetchedProducts": 39,
-      "updatedAt": "2026-12-26T22:36:01+05:00"
+      "productsCount": 21,
+      "fetchedProducts": 20,
+      "updatedAt": "2026-12-27T10:41:15+05:00"
     },
     {
       "id": "703940297075",
@@ -2190,9 +2156,9 @@
       "id": "703930204531",
       "title": "Unstitched Daily Wear Winter Printed 3PC",
       "handle": "unstitched-daily-wear-winter-printed-3pc",
-      "productsCount": 31,
-      "fetchedProducts": 30,
-      "updatedAt": "2026-12-26T22:29:49+05:00"
+      "productsCount": 16,
+      "fetchedProducts": 16,
+      "updatedAt": "2026-12-27T09:21:13+05:00"
     },
     {
       "id": "712048017779",
@@ -2214,17 +2180,17 @@
       "id": "707863216499",
       "title": "Unstitched Velvet Collection 3PC",
       "handle": "unstitched-velvet-collection-3pc",
-      "productsCount": 14,
-      "fetchedProducts": 11,
-      "updatedAt": "2026-12-26T22:37:09+05:00"
+      "productsCount": 11,
+      "fetchedProducts": 8,
+      "updatedAt": "2026-12-27T09:33:50+05:00"
     },
     {
       "id": "642743533939",
       "title": "WINTER 2026",
       "handle": "winter-2026",
-      "productsCount": 444,
-      "fetchedProducts": 377,
-      "updatedAt": "2026-12-26T22:41:36+05:00"
+      "productsCount": 380,
+      "fetchedProducts": 314,
+      "updatedAt": "2026-12-27T10:41:14+05:00"
     },
     {
       "id": "711050789235",
@@ -2238,49 +2204,49 @@
       "id": "712728052083",
       "title": "Winter Clearence Sale Flat 1990",
       "handle": "winter-clearence-sale-flat-1990",
-      "productsCount": 71,
-      "fetchedProducts": 71,
-      "updatedAt": "2026-12-26T22:32:43+05:00"
+      "productsCount": 61,
+      "fetchedProducts": 61,
+      "updatedAt": "2026-12-27T10:15:18+05:00"
     },
     {
       "id": "712728609139",
       "title": "Winter Clearence Sale Flat 2495",
       "handle": "winter-clearence-sale-flat-2495",
-      "productsCount": 60,
-      "fetchedProducts": 60,
-      "updatedAt": "2026-12-26T22:35:53+05:00"
+      "productsCount": 57,
+      "fetchedProducts": 57,
+      "updatedAt": "2026-12-27T05:54:59+05:00"
     },
     {
       "id": "712729624947",
       "title": "Winter Clearence Sale Flat 2995",
       "handle": "winter-clearence-sale-flat-2995",
-      "productsCount": 33,
-      "fetchedProducts": 33,
-      "updatedAt": "2026-12-26T22:02:48+05:00"
+      "productsCount": 30,
+      "fetchedProducts": 30,
+      "updatedAt": "2026-12-27T07:44:22+05:00"
     },
     {
       "id": "712789197171",
       "title": "Winter Clearence Sale Flat 3195",
       "handle": "winter-clearence-sale-flat-3195",
-      "productsCount": 36,
-      "fetchedProducts": 36,
-      "updatedAt": "2026-12-26T22:37:10+05:00"
+      "productsCount": 32,
+      "fetchedProducts": 32,
+      "updatedAt": "2026-12-27T09:21:19+05:00"
     },
     {
       "id": "709907579251",
       "title": "Winter Clearence Sale Flat 3495",
       "handle": "bareeze-embroidered-karandi-3pc",
-      "productsCount": 22,
-      "fetchedProducts": 22,
-      "updatedAt": "2026-12-26T21:17:48+05:00"
+      "productsCount": 11,
+      "fetchedProducts": 11,
+      "updatedAt": "2026-12-27T10:04:39+05:00"
     },
     {
       "id": "712787362163",
       "title": "Winter Clearence Sale Flat 895",
       "handle": "winter-clearence-sale-flat-895",
-      "productsCount": 25,
-      "fetchedProducts": 25,
-      "updatedAt": "2026-12-26T22:35:18+05:00"
+      "productsCount": 23,
+      "fetchedProducts": 23,
+      "updatedAt": "2026-12-27T10:12:25+05:00"
     },
     {
       "id": "711049183603",
@@ -2318,41 +2284,41 @@
       "id": "705764360563",
       "title": "Winter Single Shawl Pcs",
       "handle": "limelight-winter-2026-woolen-shawl",
-      "productsCount": 8,
-      "fetchedProducts": 8,
-      "updatedAt": "2026-12-26T21:23:33+05:00"
+      "productsCount": 7,
+      "fetchedProducts": 7,
+      "updatedAt": "2026-12-27T10:27:10+05:00"
     },
     {
       "id": "704567542131",
       "title": "Winter Unstitched Daily Wear Embroidered 2pc",
       "handle": "winter-unstitched-daily-wear-embroidered-2pc",
-      "productsCount": 47,
-      "fetchedProducts": 15,
-      "updatedAt": "2026-12-26T19:52:56+05:00"
+      "productsCount": 46,
+      "fetchedProducts": 14,
+      "updatedAt": "2026-12-27T06:09:56+05:00"
     },
     {
       "id": "704571474291",
       "title": "Winter Unstitched Daily Wear Hitcodes 3 PC",
       "handle": "winter-unstitched-daily-wear-hitcodes-3-pc",
-      "productsCount": 8,
-      "fetchedProducts": 8,
-      "updatedAt": "2026-12-26T19:29:35+05:00"
+      "productsCount": 7,
+      "fetchedProducts": 7,
+      "updatedAt": "2026-12-26T23:29:47+05:00"
     },
     {
       "id": "693206647155",
       "title": "Winters Hit Codes",
       "handle": "winters-hot-codes",
-      "productsCount": 8,
-      "fetchedProducts": 8,
-      "updatedAt": "2026-12-26T19:29:35+05:00"
+      "productsCount": 7,
+      "fetchedProducts": 7,
+      "updatedAt": "2026-12-26T23:29:47+05:00"
     },
     {
       "id": "703271010675",
       "title": "Zarmeen & Emaan",
       "handle": "zarmeen-emaan",
-      "productsCount": 1508,
-      "fetchedProducts": 918,
-      "updatedAt": "2026-12-26T22:41:36+05:00"
+      "productsCount": 1426,
+      "fetchedProducts": 837,
+      "updatedAt": "2026-12-27T10:41:14+05:00"
     },
     {
       "id": "703275172211",
