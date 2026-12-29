@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ok": true,
-  "generatedAt": "2026-12-29T07:15:51.400Z",
+  "generatedAt": "2026-12-29T20:02:36.770Z",
   "dryRun": false,
   "checks": [
     {
@@ -25,11 +25,11 @@
     {
       "id": "collection-product-coverage",
       "ok": true,
-      "actual": 0.8837765712708199,
-      "required": 0.6970509383378016,
-      "fetchedMemberships": 9604,
-      "reportedMemberships": 10867,
-      "previous": 0.871313672922252
+      "actual": 0.8830952846801018,
+      "required": 0.707021257016656,
+      "fetchedMemberships": 9027,
+      "reportedMemberships": 10222,
+      "previous": 0.8837765712708199
     },
     {
       "id": "duplicate-supplier-skus",
@@ -47,54 +47,54 @@
     {
       "id": "catalogue-emergency-floor",
       "ok": true,
-      "actual": 2444,
+      "actual": 2448,
       "required": 50
     },
     {
       "id": "catalogue-shrink-limit",
       "ok": true,
-      "actual": 2444,
-      "required": 1927,
-      "previous": 2409
+      "actual": 2448,
+      "required": 1955,
+      "previous": 2444
     },
     {
       "id": "downstream-size-limit",
       "ok": true,
-      "actual": 2444,
+      "actual": 2448,
       "requiredMaximum": 10000
     }
   ],
   "summary": {
     "sourceProducts": 2870,
     "sourceCollections": 170,
-    "includedSourceProducts": 2417,
-    "excludedSourceProducts": 453,
+    "includedSourceProducts": 2421,
+    "excludedSourceProducts": 449,
     "ambiguousSourceProducts": 0,
-    "candidateProducts": 2444,
-    "previousCatalogueProducts": 2409,
-    "candidateVsPreviousPercent": 1.45288501452885,
-    "collectionProductCoverage": 0.8837765712708199,
-    "previousCollectionProductCoverage": 0.871313672922252,
+    "candidateProducts": 2448,
+    "previousCatalogueProducts": 2444,
+    "candidateVsPreviousPercent": 0.16366612111292964,
+    "collectionProductCoverage": 0.8830952846801018,
+    "previousCollectionProductCoverage": 0.8837765712708199,
     "taxonomyFingerprint": "d439e6a2fcd5f38b4a65e4f075c01d2c64b7f56016179a52b4ce3b2f415fe7e9",
     "previousTaxonomyFingerprint": "d439e6a2fcd5f38b4a65e4f075c01d2c64b7f56016179a52b4ce3b2f415fe7e9",
-    "relationMappedProducts": 409,
-    "relationUnmappedProducts": 2035,
+    "relationMappedProducts": 378,
+    "relationUnmappedProducts": 2070,
     "relationGroups": 36,
     "relationGroupsWith3PlusProducts": 36,
     "ambiguousRelationProducts": 0,
-    "genericCollectionsRejected": 19,
-    "multiBrandCollectionsRejected": 58
+    "genericCollectionsRejected": 20,
+    "multiBrandCollectionsRejected": 57
   },
   "relationMapping": {
-    "relationMappedProducts": 409,
-    "relationUnmappedProducts": 2035,
+    "relationMappedProducts": 378,
+    "relationUnmappedProducts": 2070,
     "relationGroups": 36,
     "relationGroupsWith3PlusProducts": 36,
     "ambiguousRelationProducts": 0,
-    "genericCollectionsRejected": 19,
-    "multiBrandCollectionsRejected": 58,
+    "genericCollectionsRejected": 20,
+    "multiBrandCollectionsRejected": 57,
     "anomalyCollectionsRejected": 0,
-    "undersizedCollectionsRejected": 15,
+    "undersizedCollectionsRejected": 16,
     "safeCandidateCollections": 36,
     "groups": [
       {
@@ -141,8 +141,8 @@
         "collectionTitle": "BRAND-BAREEZE",
         "collectionHandle": "bareeze-digital-classic-printed-lawn-3pc",
         "brand": "Bareeze",
-        "products": 15,
-        "available": 15,
+        "products": 11,
+        "available": 11,
         "productCodes": [
           "BAREZE-CHIF-V1-2P-DD-01",
           "BAREZE-CHIF-V1-2P-DD-02",
@@ -152,13 +152,9 @@
           "BAREZE-CHIF-V1-2P-DD-06",
           "BAREZE-DHNK-3P-EHT-2037",
           "BAREZE-DHNK-3P-V2-EHT-1511",
-          "BRZE-EMB-KRNDI-V18-3P-DLWR-02",
-          "BRZE-EMB-KRNDI-V22-3P-DLWR-03",
-          "BRZE-EMB-KRNDI-V28-3P-DLWR-02",
-          "BRZE-EMB-KRNDI-V30-3P-DLWR-05",
           "CHINYERE-KHD-YELLOW-3PC-13",
           "MBRND-DHNK-3P-BIKRM-D-5160",
-          "MBRND-DHNK-3P-BIKRM-D-5165"
+          "MBRND-DHNK-3P-BIKRM-D-5179"
         ]
       },
       {
@@ -381,6 +377,22 @@
         ]
       },
       {
+        "relationKey": "dawood_collection:706884501875",
+        "collectionId": "706884501875",
+        "collectionTitle": "Luxury Makhmal",
+        "collectionHandle": "luxury-makhmal",
+        "brand": "Zarineh",
+        "products": 5,
+        "available": 5,
+        "productCodes": [
+          "RAHA-ZARINEH-KHD-3P-RA-02",
+          "RAHA-ZARINEH-KHD-3P-RA-03",
+          "RAHA-ZARINEH-KHD-3P-RA-04",
+          "RAHA-ZARINEH-KHD-3P-RA-06",
+          "RAHA-ZARINEH-KHD-3P-RA-09"
+        ]
+      },
+      {
         "relationKey": "dawood_collection:710077153651",
         "collectionId": "710077153651",
         "collectionTitle": "Raqs By Uneq Digital Printed Slub Khaddar 3PC",
@@ -396,37 +408,20 @@
         ]
       },
       {
-        "relationKey": "dawood_collection:711449608563",
-        "collectionId": "711449608563",
-        "collectionTitle": "Rung-o-Roop By Anaya Noor Heavy Emb Khaddar With Printed Jacquard Shawls 3PC",
-        "collectionHandle": "rung-o-roop-by-anaya-noor-heavy-emb-khaddar-with-printed-jacquard-shawls-3pc",
-        "brand": "Anaya Noor",
-        "products": 4,
-        "available": 4,
-        "productCodes": [
-          "RUNG-O-ROOP-ANAYANOOR-W26-AN01",
-          "RUNG-O-ROOP-ANAYANOOR-W26-AN03",
-          "RUNG-O-ROOP-ANAYANOOR-W26-AN09",
-          "RUNG-O-ROOP-ANAYANOOR-W26-AN10"
-        ]
-      },
-      {
         "relationKey": "dawood_collection:712036221299",
         "collectionId": "712036221299",
         "collectionTitle": "BRAND-NISHAT",
         "collectionHandle": "brand-nishat",
         "brand": "Nishat",
-        "products": 10,
-        "available": 10,
+        "products": 8,
+        "available": 8,
         "productCodes": [
-          "NISHAT-LIN-V4-3P-PRSHY-42503148",
           "NISHAT-LIN-V4-3P-PRSHY-42503151",
           "NISHAT-PRNT3-6490-1562",
           "NISHAT-PRNT3-6490-1564",
           "NISHAT-PRNT3-6990-1290",
           "NISHAT-PRNT3-6990-1292",
           "NISHAT-W26LIN-V2-3P-HM-42502652",
-          "NISHAT-W26LIN-V2-3P-HM-FE2698",
           "NISHT-W26-KHD-BLMUST-3P-HA-29",
           "NISHT-W26-KHD-BLRED-3P-HA-29"
         ]
@@ -437,18 +432,14 @@
         "collectionTitle": "BRAND-BIN SAEED",
         "collectionHandle": "brand-bin-saeed",
         "brand": "Bin Saeed",
-        "products": 9,
-        "available": 9,
+        "products": 5,
+        "available": 5,
         "productCodes": [
           "BINSAEED-KHD-V1-3P-HM-04",
-          "BINSAEED-KHD-V1-3P-HM-05",
           "BINSAEED-KHD-V1-3P-HM-08",
-          "BINSAEED-KHD-V4-3P-HM-01",
           "BINSAEED-KHD-V4-3P-HM-03",
           "BINSAEED-KHD-V4-3P-HM-04",
-          "BINSAEED-KHD-V4-3P-HM-05",
-          "BINSAEED-KHD-V4-3P-HM-06",
-          "BINSAEED-KHD-V4-3P-HM-08"
+          "BINSAEED-KHD-V4-3P-HM-05"
         ]
       },
       {
@@ -484,10 +475,9 @@
         "collectionTitle": "BRAND-CHARIZMA",
         "collectionHandle": "brand-charizma",
         "brand": "Charizma",
-        "products": 7,
-        "available": 7,
+        "products": 6,
+        "available": 6,
         "productCodes": [
-          "CHRZMA-DHNK-3P-EHT-2134",
           "EMBROIDERED-LINEN-3P-AO1",
           "SLUB-KHADDAR-EMBROIDERED-A14",
           "SLUB-KHADDAR-EMBROIDERED-A16",
@@ -546,12 +536,12 @@
           "SAPHIRE-JAQKRND-V1-3P-AC-04",
           "SAPHIRE-JAQKRND-V1-3P-AC-05",
           "SAPHIRE-JAQKRND-V1-3P-AC-06",
-          "SAPPHR-FWKHD-3P-ABR-2101W",
           "SAPPHR-FWKHD-3P-ABR-2104W",
-          "SAPPHR-FWKHD-3P-ABR-2105W",
           "SAPPHR-FWKHD-3P-ABR-21078",
-          "SAPPHR-FWKHD-3P-ABR-21082",
-          "SAPPHR-FWKHD-3P-ABR-21092"
+          "SAPPHR-FWKHD-3P-ABR-21090",
+          "SAPPHR-FWKHD-3P-ABR-21091",
+          "SAPPHR-FWKHD-3P-ABR-21092",
+          "SAPPHR-FWKHD-3P-ABR-21095"
         ]
       },
       {
@@ -560,39 +550,18 @@
         "collectionTitle": "BRANDS-SHANAYA",
         "collectionHandle": "brands-shanaya",
         "brand": "Shanaya",
-        "products": 30,
-        "available": 30,
+        "products": 9,
+        "available": 9,
         "productCodes": [
-          "AIRA-SHN-KHD-V321-3P-03",
           "AIRA-SHN-KHD-V321-3P-04",
           "AIRA-SHN-KHD-V321-3P-07",
-          "ANAYA-KHD-V287-2P-SHN-01",
-          "ANAYA-KHD-V287-2P-SHN-02",
-          "ANAYA-KHD-V287-2P-SHN-03",
-          "ANAYA-KHD-V287-2P-SHN-04",
-          "ANAYA-KHD-V287-2P-SHN-05",
-          "ANAYA-KHD-V287-2P-SHN-06",
-          "ANAYA-KHD-V287-2P-SHN-07",
-          "ANAYA-KHD-V287-2P-SHN-08",
-          "ANAYA-KHD-V287-2P-SHN-09",
           "ANAYA-SHN-LIN-V315-3P-04",
-          "ASHNOR-SHN-CKKHD-V294-3P-08",
-          "ASHNOR-SHN-CKKHD-V294-3P-10",
-          "DURFISHA-SHN-PECH-V324-3P-02",
-          "DURFISHA-SHN-PECH-V324-3P-04",
-          "DURFISHA-SHN-PECH-V324-3P-05",
-          "DURFISHA-SHN-PECH-V324-3P-10",
-          "FASANA-SHN-DHN-BRWN-3P-04",
-          "GULKARI3-SHN-PECH-V3-3P-01",
-          "GULKARI3-SHN-PECH-V3-3P-02",
-          "GULKARI3-SHN-PECH-V3-3P-03",
-          "GULKARI3-SHN-PECH-V3-3P-05",
           "GULKARI3-SHN-PECH-V3-3P-07",
           "GULKARI3-SHN-PECH-V3-3P-10",
+          "MUSHQ-SHN-LIN-V285-3P-06",
           "NAINA-SHN-LWN-V212-2P-04",
           "SAMAVIA-SHN-COTKHD-V328-3P-03",
-          "ZARYAB-SHN-KHD-V334-3P-04",
-          "ZARYAB-SHN-KHD-V334-3P-10"
+          "ZARYAB-SHN-KHD-V334-3P-04"
         ]
       },
       {
@@ -731,7 +700,7 @@
         "collectionHandle": "royal-galleria-by-parishay-luxury-marina26",
         "brand": "Parishay",
         "products": 16,
-        "available": 5,
+        "available": 6,
         "productCodes": [
           "ROYALGALL-PRSHY-MARIN-RG-01",
           "ROYALGALL-PRSHY-MARIN-RG-02",
@@ -792,7 +761,7 @@
         "collectionHandle": "sehej-by-tawakkal-luxury-winter26",
         "brand": "Tawakkal",
         "products": 21,
-        "available": 3,
+        "available": 2,
         "productCodes": [
           "LUEUR-TWKL-LP-3P-6676",
           "LUEUR-TWKL-LP-3P-6677",
@@ -905,10 +874,10 @@
     ]
   },
   "exclusionReasons": {
-    "menswear-signal": 113,
+    "menswear-signal": 110,
     "single-piece-not-approved-suit-scope": 18,
-    "garment-size-variants": 297,
-    "ready-to-wear-or-stitched-signal": 266,
+    "garment-size-variants": 296,
+    "ready-to-wear-or-stitched-signal": 265,
     "semi-stitched-supplier-description": 25
   },
   "duplicateSourceCodes": [],
@@ -1041,6 +1010,14 @@
       "anomaly": null
     },
     {
+      "id": "701103669619",
+      "title": "Men's Wear Wash & Wear Unstitched Daily Wear",
+      "handle": "mens-wear-wash-wear",
+      "reportedProducts": 27,
+      "fetchedProducts": 13,
+      "anomaly": null
+    },
+    {
       "id": "701972644211",
       "title": "Pakeezah",
       "handle": "pakeezah",
@@ -1065,19 +1042,11 @@
       "anomaly": null
     },
     {
-      "id": "694135226739",
-      "title": "Summer Unstitched Daily Wear Hitcodes 3 PC",
-      "handle": "summer-trending-plain-embroidered-hit-codes",
-      "reportedProducts": 13,
-      "fetchedProducts": 6,
-      "anomaly": null
-    },
-    {
       "id": "701074964851",
       "title": "Unstitched Daily Embroidered 3pc",
       "handle": "unstitched-daily-wear-embroidered-3pc",
-      "reportedProducts": 88,
-      "fetchedProducts": 33,
+      "reportedProducts": 74,
+      "fetchedProducts": 30,
       "anomaly": null
     },
     {
@@ -1099,75 +1068,9 @@
   ],
   "includedSamples": [
     {
-      "id": "15778801123699",
-      "title": "Aneelas Emb Hit Codes Dhanak 3PC",
-      "vendor": "Aneelas",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "NEW ARRIVALS",
-        "The Embroidery Edits – 12.12 Sale",
-        "Three Piece Embroidered Summer Collection",
-        "WINTER 2026",
-        "Winter Clearence Sale Flat 2995",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15634890785139",
-      "title": "V-05 | Farasha | Unstitched Premium Emb Chiffon 2PC '26",
-      "vendor": "Farasha",
-      "category": "Formal",
-      "pieceType": "2 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "Anaya Noor Emb Chiffon",
-        "FABRIC-CHIFFON",
-        "NEW ARRIVALS",
-        "The Embroidery Edits – 12.12 Sale",
-        "Two Piece Embroidered Summer Collection",
-        "Unstitched Embroidered New Arrivals"
-      ]
-    },
-    {
-      "id": "15811769860467",
-      "title": "D-09 | Khaadi | Unstitched Printed Khaddar With Emb Patches 3PC '26",
-      "vendor": "Khaadi",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "FABRIC-KHADDAR",
-        "NEW ARRIVALS",
-        "The Embroidery Edits – 12.12 Sale",
-        "Three Piece Embroidered Summer Collection",
-        "WINTER 2026",
-        "Winter Clearence Sale Flat 3195"
-      ]
-    },
-    {
-      "id": "15557461999987",
-      "title": "Mashaim Digital Printed Linen 3PC",
-      "vendor": "Mashaim",
+      "id": "15783600456051",
+      "title": "D-02 | Rijja By Murashe | Unstitched Printed Khaddar 3PC '26",
+      "vendor": "Murashe",
       "category": "Formal",
       "pieceType": "3 Piece",
       "pricingClass": "non-embroidered",
@@ -1178,7 +1081,7 @@
       "collections": [
         "12.12 Biggest Sale of the Year",
         "All Products",
-        "Blessed Friday Sale",
+        "FABRIC-KHADDAR",
         "NEW ARRIVALS",
         "PRINTED",
         "Three Piece Printed Summer Collection",
@@ -1187,29 +1090,7 @@
       ]
     },
     {
-      "id": "15678674862451",
-      "title": "D-03 | Bin Saeed | Unstitched Printed Khaddar 3PC '26",
-      "vendor": "Bin Saeed",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "non-embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "Blessed Friday Sale",
-        "BRAND-BIN SAEED",
-        "FABRIC-KHADDAR",
-        "NEW ARRIVALS",
-        "PRINTED",
-        "Three Piece Printed Summer Collection"
-      ]
-    },
-    {
-      "id": "15786205380979",
+      "id": "15786205315443",
       "title": "V-02 | Anaya Noor | Unstitched Premium Emb Chiffon 2PC '26",
       "vendor": "Anaya Noor",
       "category": "Formal",
@@ -1231,183 +1112,7 @@
       ]
     },
     {
-      "id": "15786205938035",
-      "title": "V-04 | Anaya Noor | Unstitched Premium Emb Chiffon 2PC '26",
-      "vendor": "Anaya Noor",
-      "category": "Formal",
-      "pieceType": "2 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "Anaya Noor Emb Chiffon",
-        "BRAND-ANAYA NOOR",
-        "FABRIC-CHIFFON",
-        "NEW ARRIVALS",
-        "The Embroidery Edits – 12.12 Sale",
-        "Two Piece Embroidered Summer Collection"
-      ]
-    },
-    {
-      "id": "15786205970803",
-      "title": "V-04 | Anaya Noor | Unstitched Premium Emb Chiffon 2PC '26",
-      "vendor": "Anaya Noor",
-      "category": "Formal",
-      "pieceType": "2 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "Anaya Noor Emb Chiffon",
-        "BRAND-ANAYA NOOR",
-        "FABRIC-CHIFFON",
-        "NEW ARRIVALS",
-        "The Embroidery Edits – 12.12 Sale",
-        "Two Piece Embroidered Summer Collection"
-      ]
-    },
-    {
-      "id": "15679856312691",
-      "title": "Nishat Printed & Emb Khaddar 3PC",
-      "vendor": "Nishat",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "BRAND-NISHAT",
-        "FABRIC-KHADDAR",
-        "NEW ARRIVALS",
-        "The Embroidery Edits – 12.12 Sale",
-        "Three Piece Embroidered Summer Collection",
-        "WINTER 2026"
-      ]
-    },
-    {
-      "id": "15634890883443",
-      "title": "V-05 | Farasha | Unstitched Premium Emb Chiffon 2PC '26",
-      "vendor": "Farasha",
-      "category": "Formal",
-      "pieceType": "2 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "Anaya Noor Emb Chiffon",
-        "FABRIC-CHIFFON",
-        "NEW ARRIVALS",
-        "The Embroidery Edits – 12.12 Sale",
-        "Two Piece Embroidered Summer Collection",
-        "Unstitched Embroidered New Arrivals"
-      ]
-    },
-    {
-      "id": "15786205544819",
-      "title": "V-03 | Anaya Noor | Unstitched Premium Emb Chiffon 2PC '26",
-      "vendor": "Anaya Noor",
-      "category": "Formal",
-      "pieceType": "2 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "Anaya Noor Emb Chiffon",
-        "BRAND-ANAYA NOOR",
-        "FABRIC-CHIFFON",
-        "NEW ARRIVALS",
-        "The Embroidery Edits – 12.12 Sale",
-        "Two Piece Embroidered Summer Collection"
-      ]
-    },
-    {
-      "id": "15634890817907",
-      "title": "V-05 | Farasha | Unstitched Premium Emb Chiffon 2PC '26",
-      "vendor": "Farasha",
-      "category": "Formal",
-      "pieceType": "2 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "Anaya Noor Emb Chiffon",
-        "FABRIC-CHIFFON",
-        "NEW ARRIVALS",
-        "The Embroidery Edits – 12.12 Sale",
-        "Two Piece Embroidered Summer Collection",
-        "Unstitched Embroidered New Arrivals"
-      ]
-    },
-    {
-      "id": "15198286184819",
-      "title": "Rang Preet Digital Printed Linen 3PC",
-      "vendor": "Rang Preet",
-      "category": "Luxury",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "Blessed Friday Sale",
-        "BRAND-RANG PREET",
-        "Luxury Heavy Embroidered",
-        "NEW ARRIVALS",
-        "PRINTED",
-        "Special Price Collection"
-      ]
-    },
-    {
-      "id": "15811618996595",
-      "title": "D-03 | Chamak By Anaya Noor | Unstitched Emb Dhanak With Plachi Shawl 3PC '26",
-      "vendor": "Anaya Noor",
-      "category": "Formal",
-      "pieceType": "3 Piece",
-      "pricingClass": "embroidered",
-      "seasons": [
-        "Winter",
-        "Summer"
-      ],
-      "collections": [
-        "12.12 Biggest Sale of the Year",
-        "All Products",
-        "BRAND-ANAYA NOOR",
-        "NEW ARRIVALS",
-        "The Embroidery Edits – 12.12 Sale",
-        "Three Piece Embroidered Summer Collection",
-        "Winter Clearence Sale Flat 3195",
-        "Zarmeen & Emaan"
-      ]
-    },
-    {
-      "id": "15662427865459",
+      "id": "15662427963763",
       "title": "V-06 | Bareeze | Unstitched Emb Chiffon 2PC '26",
       "vendor": "Bareeze",
       "category": "Formal",
@@ -1426,6 +1131,50 @@
         "NEW ARRIVALS",
         "The Embroidery Edits – 12.12 Sale",
         "Two Piece Embroidered Summer Collection"
+      ]
+    },
+    {
+      "id": "15753603023219",
+      "title": "D-50 | Safina | Unstitched Printed Khaddar 3PC '26",
+      "vendor": "Safina",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "non-embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "FABRIC-KHADDAR",
+        "NEW ARRIVALS",
+        "PRINTED",
+        "The Print Edits – 12.12 Sale",
+        "Three Piece Printed Summer Collection",
+        "Unstitched Daily Wear Winter Printed 3PC"
+      ]
+    },
+    {
+      "id": "15647398330739",
+      "title": "D-15420 | Raqs By Uneq | Unstitched Printed Khaddar 3PC '26",
+      "vendor": "Uneq",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "non-embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "Blessed Friday Sale",
+        "FABRIC-KHADDAR",
+        "NEW ARRIVALS",
+        "PRINTED",
+        "Raqs By Uneq Digital Printed Slub Khaddar 3PC",
+        "The Print Edits – 12.12 Sale"
       ]
     },
     {
@@ -1451,9 +1200,141 @@
       ]
     },
     {
-      "id": "15584242565491",
-      "title": "D-14526 | Raqs By Uneq | Unstitched Printed Khaddar 3PC '26",
-      "vendor": "Uneq",
+      "id": "15786205086067",
+      "title": "V-01 | Anaya Noor | Unstitched Premium Emb Chiffon 2PC '26",
+      "vendor": "Anaya Noor",
+      "category": "Formal",
+      "pieceType": "2 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "Anaya Noor Emb Chiffon",
+        "BRAND-ANAYA NOOR",
+        "FABRIC-CHIFFON",
+        "NEW ARRIVALS",
+        "The Embroidery Edits – 12.12 Sale",
+        "Two Piece Embroidered Summer Collection"
+      ]
+    },
+    {
+      "id": "15634890883443",
+      "title": "V-05 | Farasha | Unstitched Premium Emb Chiffon 2PC '26",
+      "vendor": "Farasha",
+      "category": "Formal",
+      "pieceType": "2 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "Anaya Noor Emb Chiffon",
+        "FABRIC-CHIFFON",
+        "NEW ARRIVALS",
+        "The Embroidery Edits – 12.12 Sale",
+        "Two Piece Embroidered Summer Collection",
+        "Unstitched Embroidered New Arrivals"
+      ]
+    },
+    {
+      "id": "15662427996531",
+      "title": "V-06 | Bareeze | Unstitched Emb Chiffon 2PC '26",
+      "vendor": "Bareeze",
+      "category": "Formal",
+      "pieceType": "2 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "Anaya Noor Emb Chiffon",
+        "BRAND-BAREEZE",
+        "FABRIC-CHIFFON",
+        "NEW ARRIVALS",
+        "The Embroidery Edits – 12.12 Sale",
+        "Two Piece Embroidered Summer Collection"
+      ]
+    },
+    {
+      "id": "15811770941811",
+      "title": "D-04 | Khaadi | Unstitched Printed Khaddar With Emb Patches 3PC '26",
+      "vendor": "Khaadi",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "FABRIC-KHADDAR",
+        "NEW ARRIVALS",
+        "The Embroidery Edits – 12.12 Sale",
+        "Three Piece Embroidered Summer Collection",
+        "WINTER 2026",
+        "Winter Clearence Sale Flat 3195"
+      ]
+    },
+    {
+      "id": "15811768746355",
+      "title": "D-16 | Khaadi | Unstitched Printed Khaddar With Emb Patches 3PC '26",
+      "vendor": "Khaadi",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "FABRIC-KHADDAR",
+        "NEW ARRIVALS",
+        "The Embroidery Edits – 12.12 Sale",
+        "Three Piece Embroidered Summer Collection",
+        "WINTER 2026",
+        "Winter Clearence Sale Flat 3195"
+      ]
+    },
+    {
+      "id": "15778801123699",
+      "title": "Aneelas Emb Hit Codes Dhanak 3PC",
+      "vendor": "Aneelas",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "NEW ARRIVALS",
+        "The Embroidery Edits – 12.12 Sale",
+        "Three Piece Embroidered Summer Collection",
+        "WINTER 2026",
+        "Winter Clearence Sale Flat 2995",
+        "Zarmeen & Emaan"
+      ]
+    },
+    {
+      "id": "15678674960755",
+      "title": "D-04 | Bin Saeed | Unstitched Printed Khaddar 3PC '26",
+      "vendor": "Bin Saeed",
       "category": "Formal",
       "pieceType": "3 Piece",
       "pricingClass": "non-embroidered",
@@ -1465,19 +1346,41 @@
         "12.12 Biggest Sale of the Year",
         "All Products",
         "Blessed Friday Sale",
+        "BRAND-BIN SAEED",
+        "FABRIC-KHADDAR",
         "NEW ARRIVALS",
         "PRINTED",
-        "Three Piece Printed Summer Collection",
+        "Three Piece Printed Summer Collection"
+      ]
+    },
+    {
+      "id": "15811769500019",
+      "title": "D-11 | Khaadi | Unstitched Printed Khaddar With Emb Patches 3PC '26",
+      "vendor": "Khaadi",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "FABRIC-KHADDAR",
+        "NEW ARRIVALS",
+        "The Embroidery Edits – 12.12 Sale",
+        "Three Piece Embroidered Summer Collection",
         "WINTER 2026",
-        "Winter Clearence Sale Flat 1990"
+        "Winter Clearence Sale Flat 3195"
       ]
     },
     {
-      "id": "15786206101875",
-      "title": "V-04 | Anaya Noor | Unstitched Premium Emb Chiffon 2PC '26",
-      "vendor": "Anaya Noor",
+      "id": "15679856312691",
+      "title": "Nishat Printed & Emb Khaddar 3PC",
+      "vendor": "Nishat",
       "category": "Formal",
-      "pieceType": "2 Piece",
+      "pieceType": "3 Piece",
       "pricingClass": "embroidered",
       "seasons": [
         "Winter",
@@ -1486,20 +1389,42 @@
       "collections": [
         "12.12 Biggest Sale of the Year",
         "All Products",
-        "Anaya Noor Emb Chiffon",
-        "BRAND-ANAYA NOOR",
-        "FABRIC-CHIFFON",
+        "BRAND-NISHAT",
+        "FABRIC-KHADDAR",
         "NEW ARRIVALS",
         "The Embroidery Edits – 12.12 Sale",
-        "Two Piece Embroidered Summer Collection"
+        "Three Piece Embroidered Summer Collection",
+        "WINTER 2026"
       ]
     },
     {
-      "id": "15786205905267",
-      "title": "V-03 | Anaya Noor | Unstitched Premium Emb Chiffon 2PC '26",
+      "id": "15780596613491",
+      "title": "D-92 | Sapphire | Unstitched Printed Khaddar 3PC '26",
+      "vendor": "Sapphire",
+      "category": "Formal",
+      "pieceType": "3 Piece",
+      "pricingClass": "non-embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "BRAND-SAPPHIRE",
+        "FABRIC-KHADDAR",
+        "NEW ARRIVALS",
+        "PRINTED",
+        "The Print Edits – 12.12 Sale",
+        "Three Piece Printed Summer Collection"
+      ]
+    },
+    {
+      "id": "15811618963827",
+      "title": "D-04 | Chamak By Anaya Noor | Unstitched Emb Dhanak With Plachi Shawl 3PC '26",
       "vendor": "Anaya Noor",
       "category": "Formal",
-      "pieceType": "2 Piece",
+      "pieceType": "3 Piece",
       "pricingClass": "embroidered",
       "seasons": [
         "Winter",
@@ -1508,12 +1433,12 @@
       "collections": [
         "12.12 Biggest Sale of the Year",
         "All Products",
-        "Anaya Noor Emb Chiffon",
         "BRAND-ANAYA NOOR",
-        "FABRIC-CHIFFON",
         "NEW ARRIVALS",
         "The Embroidery Edits – 12.12 Sale",
-        "Two Piece Embroidered Summer Collection"
+        "Three Piece Embroidered Summer Collection",
+        "Winter Clearence Sale Flat 3195",
+        "Zarmeen & Emaan"
       ]
     },
     {
@@ -1537,29 +1462,65 @@
         "Raqs By Uneq Digital Printed Slub Khaddar 3PC",
         "Three Piece Printed Summer Collection"
       ]
+    },
+    {
+      "id": "15786205577587",
+      "title": "V-02 | Anaya Noor | Unstitched Premium Emb Chiffon 2PC '26",
+      "vendor": "Anaya Noor",
+      "category": "Formal",
+      "pieceType": "2 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "Anaya Noor Emb Chiffon",
+        "BRAND-ANAYA NOOR",
+        "FABRIC-CHIFFON",
+        "NEW ARRIVALS",
+        "The Embroidery Edits – 12.12 Sale",
+        "Two Piece Embroidered Summer Collection"
+      ]
+    },
+    {
+      "id": "15786205675891",
+      "title": "V-03 | Anaya Noor | Unstitched Premium Emb Chiffon 2PC '26",
+      "vendor": "Anaya Noor",
+      "category": "Formal",
+      "pieceType": "2 Piece",
+      "pricingClass": "embroidered",
+      "seasons": [
+        "Winter",
+        "Summer"
+      ],
+      "collections": [
+        "12.12 Biggest Sale of the Year",
+        "All Products",
+        "Anaya Noor Emb Chiffon",
+        "BRAND-ANAYA NOOR",
+        "FABRIC-CHIFFON",
+        "NEW ARRIVALS",
+        "The Embroidery Edits – 12.12 Sale",
+        "Two Piece Embroidered Summer Collection"
+      ]
     }
   ],
   "ambiguousSamples": [],
   "excludedSamples": [
     {
-      "id": "15635836666227",
-      "title": "D-03 | Alkaram | Wash & Wear Menswear Suit",
-      "vendor": "Alkaram",
-      "reasons": [
-        "menswear-signal"
-      ]
-    },
-    {
-      "id": "15629894123891",
-      "title": "White Gold By Alkaram Premium Wash & Wear Menswear Suit Suit",
-      "vendor": "Alkaram",
-      "reasons": [
-        "menswear-signal"
-      ]
-    },
-    {
       "id": "15635836928371",
       "title": "D-11 | Alkaram | Wash & Wear Menswear Suit",
+      "vendor": "Alkaram",
+      "reasons": [
+        "menswear-signal"
+      ]
+    },
+    {
+      "id": "15635836666227",
+      "title": "D-03 | Alkaram | Wash & Wear Menswear Suit",
       "vendor": "Alkaram",
       "reasons": [
         "menswear-signal"
@@ -1624,6 +1585,14 @@
     {
       "id": "15635836895603",
       "title": "D-09 | Alkaram | Wash & Wear Menswear Suit",
+      "vendor": "Alkaram",
+      "reasons": [
+        "menswear-signal"
+      ]
+    },
+    {
+      "id": "15629894123891",
+      "title": "White Gold By Alkaram Premium Wash & Wear Menswear Suit Suit",
       "vendor": "Alkaram",
       "reasons": [
         "menswear-signal"
